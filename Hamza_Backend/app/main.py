@@ -1,0 +1,49 @@
+
+from fastapi import FastAPI, HTTPException
+from sqlalchemy import text
+from sqlalchemy.exc import SQLAlchemyError
+from app.db.database import engine
+
+app = FastAPI(
+    title="MediGuard AI",
+    description="Intelligent Prescription and Medication Adherence Assistant",
+    version="1.0.0"
+)
+
+
+@app.get("/")
+def home():
+    return {
+        "project": "MediGuard AI",
+        "message": "Backend is running successfully"
+    }
+
+
+@app.get("/health")
+def health_check():
+    return {
+        "status": "healthy"
+    }
+
+
+@app.get("/db-health")
+def database_health():
+
+    try:
+        with engine.connect() as connection:
+
+            database_name = connection.execute(
+                text("SELECT current_database()")
+            ).scalar_one()
+
+        return {
+            "status": "success",
+            "database": database_name,
+            "message": "PostgreSQL connected successfully"
+        }
+
+    except SQLAlchemyError:
+        raise HTTPException(
+            status_code=503,
+            detail="Database connection failed"
+        )
