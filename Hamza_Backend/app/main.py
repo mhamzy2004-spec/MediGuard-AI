@@ -3,12 +3,16 @@ from fastapi import FastAPI, HTTPException
 from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from app.db.database import engine
+from app.api.medicines import router as medicine_router
+
 
 app = FastAPI(
     title="MediGuard AI",
     description="Intelligent Prescription and Medication Adherence Assistant",
     version="1.0.0"
 )
+
+app.include_router(medicine_router)
 
 
 @app.get("/")
