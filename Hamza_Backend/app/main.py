@@ -4,7 +4,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from app.db.database import engine
 from app.api.medicines import router as medicine_router
-
+from app.api.prescriptions import router as prescription_router
 
 app = FastAPI(
     title="MediGuard AI",
@@ -13,6 +13,7 @@ app = FastAPI(
 )
 
 app.include_router(medicine_router)
+app.include_router(prescription_router)
 
 
 @app.get("/")
