@@ -1,10 +1,12 @@
 
 from fastapi import APIRouter, Depends, HTTPException
+
 from sqlalchemy.orm import Session
 from sqlalchemy.exc import SQLAlchemyError
 
 from app.db.database import get_db
-from app.models.patient import Patient
+
+from app.models.user import User, UserRole
 
 from app.schemas.prescription import (
     PrescriptionCreate,
@@ -17,6 +19,16 @@ from app.services.prescription_service import (
     get_patient_prescriptions
 )
 
+from app.core.dependencies import (
+    get_current_user,
+    require_roles
+)
+
+from app.core.permissions import (
+    check_patient_access,
+    check_prescription_access
+)
+
 
 router = APIRouter(
     prefix="/prescriptions",
@@ -24,7 +36,6 @@ router = APIRouter(
 )
 
 
-# 1. Create prescription
 @router.post(
     "/create",
     response_model=PrescriptionResponse,
@@ -32,8 +43,21 @@ router = APIRouter(
 )
 def store_prescription(
     data: PrescriptionCreate,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(
+        require_roles(UserRole.PATIENT)
+    )
 ):
+
+    check_patient_access(
+        db, current_user, data.patient_id
+    )
+
+    if data.doctor_id is not None:
+        raise HTTPException(
+            status_code=403,
+            detail="Doctor assignment requires authorization"
+        )
 
     try:
         return create_prescription(db, data)
@@ -51,43 +75,39 @@ def store_prescription(
         )
 
 
-# 2. Retrieve prescription by ID
 @router.get(
     "/{prescription_id}",
     response_model=PrescriptionResponse
 )
 def prescription_details(
     prescription_id: int,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
 ):
 
-    result = get_prescription(db, prescription_id)
+    check_prescription_access(
+        db, current_user, prescription_id
+    )
 
-    if result is None:
-        raise HTTPException(
-            status_code=404,
-            detail="Prescription not found"
-        )
-
-    return result
+    return get_prescription(
+        db, prescription_id
+    )
 
 
-# 3. Retrieve all prescriptions of a patient
 @router.get(
     "/patient/{patient_id}",
     response_model=list[PrescriptionResponse]
 )
 def patient_prescriptions(
     patient_id: int,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
 ):
 
-    patient = db.get(Patient, patient_id)
+    check_patient_access(
+        db, current_user, patient_id
+    )
 
-    if patient is None:
-        raise HTTPException(
-            status_code=404,
-            detail="Patient not found"
-        )
-
-    return get_patient_prescriptions(db, patient_id)
+    return get_patient_prescriptions(
+        db, patient_id
+    )

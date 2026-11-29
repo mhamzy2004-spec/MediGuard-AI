@@ -14,6 +14,13 @@ from sqlalchemy.exc import SQLAlchemyError
 
 from app.db.database import get_db
 
+from app.models.user import User, UserRole
+
+from app.core.dependencies import (
+    get_current_user,
+    require_roles
+)
+
 from app.integrations.rxnorm import (
     search_medicine,
     get_medicine_details
@@ -36,10 +43,12 @@ router = APIRouter(
 )
 
 
-# 1. Search medicine by name
 @router.get("/search")
 async def medicine_search(
-    name: str = Query(..., min_length=2, max_length=150)
+    name: str = Query(
+        ..., min_length=2, max_length=150
+    ),
+    current_user: User = Depends(get_current_user)
 ):
 
     try:
@@ -52,13 +61,16 @@ async def medicine_search(
         )
 
 
-# 2. Retrieve medicine details
 @router.get("/details/{rxcui}")
 async def medicine_details(
-    rxcui: str = Path(..., pattern=r"^[0-9]{1,30}$")
+    rxcui: str = Path(
+        ..., pattern=r"^[0-9]{1,30}$"
+    ),
+    current_user: User = Depends(get_current_user)
 ):
 
     try:
+
         result = await get_medicine_details(rxcui)
 
         if not result:
@@ -76,14 +88,20 @@ async def medicine_details(
         )
 
 
-# 3. Save medicine in PostgreSQL
-@router.post("/save", response_model=MedicineResponse)
+@router.post(
+    "/save",
+    response_model=MedicineResponse
+)
 async def store_medicine(
     medicine: MedicineCreate,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(
+        require_roles(UserRole.ADMIN)
+    )
 ):
 
     try:
+
         details = await get_medicine_details(
             medicine.rxcui
         )
@@ -115,10 +133,13 @@ async def store_medicine(
         )
 
 
-# 4. Retrieve all saved medicines
-@router.get("/saved", response_model=list[MedicineResponse])
+@router.get(
+    "/saved",
+    response_model=list[MedicineResponse]
+)
 def saved_medicines(
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
 ):
 
     return get_all_medicines(db)

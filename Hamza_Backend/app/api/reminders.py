@@ -1,9 +1,23 @@
 
 from fastapi import APIRouter, Depends, HTTPException
+
 from sqlalchemy.orm import Session
 from sqlalchemy.exc import SQLAlchemyError, IntegrityError
 
 from app.db.database import get_db
+
+from app.models.user import User, UserRole
+
+from app.core.dependencies import (
+    get_current_user,
+    require_roles
+)
+
+from app.core.permissions import (
+    check_patient_access,
+    check_schedule_access,
+    check_reminder_access
+)
 
 from app.schemas.medication_reminder import (
     MedicationReminderCreate,
@@ -12,7 +26,6 @@ from app.schemas.medication_reminder import (
 
 from app.services.reminder_service import (
     create_reminder,
-    get_reminder,
     get_schedule_reminders,
     get_patient_reminders
 )
@@ -24,7 +37,6 @@ router = APIRouter(
 )
 
 
-# 1. Create reminder
 @router.post(
     "/create",
     response_model=MedicationReminderResponse,
@@ -32,8 +44,15 @@ router = APIRouter(
 )
 def store_reminder(
     data: MedicationReminderCreate,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(
+        require_roles(UserRole.PATIENT)
+    )
 ):
+
+    check_schedule_access(
+        db, current_user, data.schedule_id
+    )
 
     try:
         return create_reminder(db, data)
@@ -63,6 +82,7 @@ def store_reminder(
         )
 
     except IntegrityError as error:
+
         if getattr(error.orig, "sqlstate", None) == "23505":
             raise HTTPException(
                 status_code=409,
@@ -81,68 +101,54 @@ def store_reminder(
         )
 
 
-# 2. Retrieve reminder by ID
 @router.get(
     "/{reminder_id}",
     response_model=MedicationReminderResponse
 )
 def reminder_details(
     reminder_id: int,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
 ):
 
-    reminder = get_reminder(db, reminder_id)
-
-    if reminder is None:
-        raise HTTPException(
-            status_code=404,
-            detail="Reminder not found"
-        )
-
-    return reminder
+    return check_reminder_access(
+        db, current_user, reminder_id
+    )
 
 
-# 3. Retrieve schedule reminders
 @router.get(
     "/schedule/{schedule_id}",
     response_model=list[MedicationReminderResponse]
 )
 def schedule_reminders(
     schedule_id: int,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
 ):
 
-    try:
-        return get_schedule_reminders(
-            db,
-            schedule_id
-        )
+    check_schedule_access(
+        db, current_user, schedule_id
+    )
 
-    except ValueError as error:
-        raise HTTPException(
-            status_code=404,
-            detail=str(error)
-        )
+    return get_schedule_reminders(
+        db, schedule_id
+    )
 
 
-# 4. Retrieve patient reminders
 @router.get(
     "/patient/{patient_id}",
     response_model=list[MedicationReminderResponse]
 )
 def patient_reminders(
     patient_id: int,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
 ):
 
-    try:
-        return get_patient_reminders(
-            db,
-            patient_id
-        )
+    check_patient_access(
+        db, current_user, patient_id
+    )
 
-    except ValueError as error:
-        raise HTTPException(
-            status_code=404,
-            detail=str(error)
-        )
+    return get_patient_reminders(
+        db, patient_id
+    )
