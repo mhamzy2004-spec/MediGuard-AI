@@ -1,0 +1,169 @@
+feature_index,drug_id,image_type,original_image,resnet_image
+0,PK-MED-001,box,datasets/medicine_images/PK-MED-001/box/glucophage-500mg-tab-50s__2.webp,datasets/processed_images/resnet50/PK-MED-001/PK-MED-001_box_001.png
+1,PK-MED-002,box,datasets/medicine_images/PK-MED-002/box/glucophage-850mg-tab-50s__2.jfif,datasets/processed_images/resnet50/PK-MED-002/PK-MED-002_box_001.png
+2,PK-MED-003,box,datasets/medicine_images/PK-MED-003/box/glucophage-1000mg-tab-50s__2.webp,datasets/processed_images/resnet50/PK-MED-003/PK-MED-003_box_001.png
+3,PK-MED-004,box,datasets/medicine_images/PK-MED-004/box/getryl 1mg.jfif,datasets/processed_images/resnet50/PK-MED-004/PK-MED-004_box_001.png
+4,PK-MED-005,box,datasets/medicine_images/PK-MED-005/box/getryl 2mg.jpg,datasets/processed_images/resnet50/PK-MED-005/PK-MED-005_box_001.png
+5,PK-MED-006,box,datasets/medicine_images/PK-MED-006/box/getryl 3mg.jfif,datasets/processed_images/resnet50/PK-MED-006/PK-MED-006_box_001.png
+6,PK-MED-007,box,datasets/medicine_images/PK-MED-007/box/getryl 4mg.jfif,datasets/processed_images/resnet50/PK-MED-007/PK-MED-007_box_001.png
+7,PK-MED-008,box,datasets/medicine_images/PK-MED-008/box/trevia 25mg.jpg,datasets/processed_images/resnet50/PK-MED-008/PK-MED-008_box_001.png
+8,PK-MED-009,box,datasets/medicine_images/PK-MED-009/box/trevia 50mg.jfif,datasets/processed_images/resnet50/PK-MED-009/PK-MED-009_box_001.png
+9,PK-MED-010,box,datasets/medicine_images/PK-MED-010/box/trevia 100mg.jfif,datasets/processed_images/resnet50/PK-MED-010/PK-MED-010_box_001.png
+10,PK-MED-011,box,datasets/medicine_images/PK-MED-011/box/treviamet-tab-50-500-mg.webp,datasets/processed_images/resnet50/PK-MED-011/PK-MED-011_box_001.png
+11,PK-MED-013,box,datasets/medicine_images/PK-MED-013/box/Treviamet-50mg1000mg_1-scaled.jpg,datasets/processed_images/resnet50/PK-MED-013/PK-MED-013_box_001.png
+12,PK-MED-014,box,datasets/medicine_images/PK-MED-014/box/jardiance 10mg.jfif,datasets/processed_images/resnet50/PK-MED-014/PK-MED-014_box_001.png
+13,PK-MED-015,box,datasets/medicine_images/PK-MED-015/box/jardiance 25mg.jfif,datasets/processed_images/resnet50/PK-MED-015/PK-MED-015_box_001.png
+14,PK-MED-016,box,datasets/medicine_images/PK-MED-016/box/forxiga 5mg.jfif,datasets/processed_images/resnet50/PK-MED-016/PK-MED-016_box_001.png
+15,PK-MED-017,box,datasets/medicine_images/PK-MED-017/box/Forxiga 10 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-017/PK-MED-017_box_001.png
+16,PK-MED-018,box,datasets/medicine_images/PK-MED-018/box/Diamicron MR 30 mg Extended-Release Tablet.jfif,datasets/processed_images/resnet50/PK-MED-018/PK-MED-018_box_001.png
+17,PK-MED-019,box,datasets/medicine_images/PK-MED-019/box/Diamicron MR 60 mg Extended-Release Tablet.jfif,datasets/processed_images/resnet50/PK-MED-019/PK-MED-019_box_001.png
+18,PK-MED-020,box,datasets/medicine_images/PK-MED-020/box/Galvus 50 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-020/PK-MED-020_box_001.png
+19,PK-MED-021,box,datasets/medicine_images/PK-MED-021/box/Zolid 15 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-021/PK-MED-021_box_001.png
+20,PK-MED-022,box,datasets/medicine_images/PK-MED-022/box/Zolid 30 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-022/PK-MED-022_box_001.png
+21,PK-MED-023,box,datasets/medicine_images/PK-MED-023/box/Trajenta 5 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-023/PK-MED-023_box_001.png
+22,PK-MED-024,box,datasets/medicine_images/PK-MED-024/box/Norvasc 5 mg Tablet.png,datasets/processed_images/resnet50/PK-MED-024/PK-MED-024_box_001.png
+23,PK-MED-025,box,datasets/medicine_images/PK-MED-025/box/Norvasc 10 mg Tablet.png,datasets/processed_images/resnet50/PK-MED-025/PK-MED-025_box_001.png
+24,PK-MED-026,box,datasets/medicine_images/PK-MED-026/box/Eziday 25 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-026/PK-MED-026_box_001.png
+25,PK-MED-027,box,datasets/medicine_images/PK-MED-027/box/Eziday 50 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-027/PK-MED-027_box_001.png
+26,PK-MED-028,box,datasets/medicine_images/PK-MED-028/box/Eziday 100 mg Tablet.png,datasets/processed_images/resnet50/PK-MED-028/PK-MED-028_box_001.png
+27,PK-MED-029,box,datasets/medicine_images/PK-MED-029/box/Co-Diovan 80 mg _12.5 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-029/PK-MED-029_box_001.png
+28,PK-MED-030,box,datasets/medicine_images/PK-MED-030/box/Co-Diovan 160 mg_12.5 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-030/PK-MED-030_box_001.png
+29,PK-MED-031,box,datasets/medicine_images/PK-MED-031/box/Co-Diovan 160 mg_25 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-031/PK-MED-031_box_001.png
+30,PK-MED-032,box,datasets/medicine_images/PK-MED-032/box/Concor 2.5 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-032/PK-MED-032_box_001.png
+31,PK-MED-033,box,datasets/medicine_images/PK-MED-033/box/Concor 5 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-033/PK-MED-033_box_001.png
+32,PK-MED-034,box,datasets/medicine_images/PK-MED-034/box/Concor 10 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-034/PK-MED-034_box_001.png
+33,PK-MED-035,box,datasets/medicine_images/PK-MED-035/box/Micardis 40 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-035/PK-MED-035_box_001.png
+34,PK-MED-036,box,datasets/medicine_images/PK-MED-036/box/Micardis 80 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-036/PK-MED-036_box_001.png
+35,PK-MED-037,box,datasets/medicine_images/PK-MED-037/box/Tritace 2.5 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-037/PK-MED-037_box_001.png
+36,PK-MED-038,box,datasets/medicine_images/PK-MED-038/box/Tritace 5 mg Tablet.png,datasets/processed_images/resnet50/PK-MED-038/PK-MED-038_box_001.png
+37,PK-MED-039,box,datasets/medicine_images/PK-MED-039/box/Tritace 10 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-039/PK-MED-039_box_001.png
+38,PK-MED-040,box,datasets/medicine_images/PK-MED-040/box/Tenormin 25 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-040/PK-MED-040_box_001.png
+39,PK-MED-041,box,datasets/medicine_images/PK-MED-041/box/Tenormin 50 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-041/PK-MED-041_box_001.png
+40,PK-MED-042,box,datasets/medicine_images/PK-MED-042/box/Tenormin 100 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-042/PK-MED-042_box_001.png
+41,PK-MED-043,box,datasets/medicine_images/PK-MED-043/box/Zestril 5 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-043/PK-MED-043_box_001.png
+42,PK-MED-044,box,datasets/medicine_images/PK-MED-044/box/Zestril 10 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-044/PK-MED-044_box_001.png
+43,PK-MED-045,box,datasets/medicine_images/PK-MED-045/box/Zestril 20 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-045/PK-MED-045_box_001.png
+44,PK-MED-046,box,datasets/medicine_images/PK-MED-046/box/Byscard 2.5 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-046/PK-MED-046_box_001.png
+45,PK-MED-047,box,datasets/medicine_images/PK-MED-047/box/Byscard 5 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-047/PK-MED-047_box_001.png
+46,PK-MED-048,box,datasets/medicine_images/PK-MED-048/box/Aldomet 250 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-048/PK-MED-048_box_001.png
+47,PK-MED-049,box,datasets/medicine_images/PK-MED-049/box/Aldomet 500 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-049/PK-MED-049_box_001.png
+48,PK-MED-055,box,datasets/medicine_images/PK-MED-055/box/Monis 60 mg Extended-Release Tablet.jfif,datasets/processed_images/resnet50/PK-MED-055/PK-MED-055_box_001.png
+49,PK-MED-057,box,datasets/medicine_images/PK-MED-057/box/Lanoxin 0.25 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-057/PK-MED-057_box_001.png
+50,PK-MED-058,box,datasets/medicine_images/PK-MED-058/box/Cordarone 100 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-058/PK-MED-058_box_001.png
+51,PK-MED-059,box,datasets/medicine_images/PK-MED-059/box/Cordarone 200 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-059/PK-MED-059_box_001.png
+52,PK-MED-060,box,datasets/medicine_images/PK-MED-060/box/Coralan 5 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-060/PK-MED-060_box_001.png
+53,PK-MED-061,box,datasets/medicine_images/PK-MED-061/box/Coralan 7.5 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-061/PK-MED-061_box_001.png
+54,PK-MED-062,box,datasets/medicine_images/PK-MED-062/box/Carveda 3.125 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-062/PK-MED-062_box_001.png
+55,PK-MED-063,box,datasets/medicine_images/PK-MED-063/box/Carveda 6.25 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-063/PK-MED-063_box_001.png
+56,PK-MED-064,box,datasets/medicine_images/PK-MED-064/box/Carveda 12.5 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-064/PK-MED-064_box_001.png
+57,PK-MED-065,box,datasets/medicine_images/PK-MED-065/box/Carveda 25 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-065/PK-MED-065_box_001.png
+58,PK-MED-066,box,datasets/medicine_images/PK-MED-066/box/Aldactone 25 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-066/PK-MED-066_box_001.png
+59,PK-MED-067,box,datasets/medicine_images/PK-MED-067/box/Aldactone 50 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-067/PK-MED-067_box_001.png
+60,PK-MED-068,box,datasets/medicine_images/PK-MED-068/box/Aldactone 100 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-068/PK-MED-068_box_001.png
+61,PK-MED-070,box,datasets/medicine_images/PK-MED-070/box/Isoket 10 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-070/PK-MED-070_box_001.png
+62,PK-MED-071,box,datasets/medicine_images/PK-MED-071/box/Isoket 20 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-071/PK-MED-071_box_001.png
+63,PK-MED-072,box,datasets/medicine_images/PK-MED-072/box/Loprin 75 mg Enteric-Coated Tablet.jfif,datasets/processed_images/resnet50/PK-MED-072/PK-MED-072_box_001.png
+64,PK-MED-074,box,datasets/medicine_images/PK-MED-074/box/Lowplat 75 mg Tablet.jfif,datasets/processed_images/resnet50/PK-MED-074/PK-MED-074_box_001.png
+65,PK-MED-075,box,datasets/medicine_images/PK-MED-075/box/Lowplat Plus 75 mg _75 mg Tablet.webp,datasets/processed_images/resnet50/PK-MED-075/PK-MED-075_box_001.png
+66,PK-MED-076,box,datasets/medicine_images/PK-MED-076/box/Lowplat Plus 75-150mg.webp,datasets/processed_images/resnet50/PK-MED-076/PK-MED-076_box_001.png
+67,PK-MED-077,box,datasets/medicine_images/PK-MED-077/box/Brilinta-60mg.jpg,datasets/processed_images/resnet50/PK-MED-077/PK-MED-077_box_001.png
+68,PK-MED-078,box,datasets/medicine_images/PK-MED-078/box/Brilinta 90 mg.jpg,datasets/processed_images/resnet50/PK-MED-078/PK-MED-078_box_001.png
+69,PK-MED-079,box,datasets/medicine_images/PK-MED-079/box/Xarelto 10 mg.jpg,datasets/processed_images/resnet50/PK-MED-079/PK-MED-079_box_001.png
+70,PK-MED-080,box,datasets/medicine_images/PK-MED-080/box/Xarelto 15 mg.jpg,datasets/processed_images/resnet50/PK-MED-080/PK-MED-080_box_001.png
+71,PK-MED-081,box,datasets/medicine_images/PK-MED-081/box/Xarelto 20 mg.jpg,datasets/processed_images/resnet50/PK-MED-081/PK-MED-081_box_001.png
+72,PK-MED-082,box,datasets/medicine_images/PK-MED-082/box/Eliquis 2.5 mg.jpg,datasets/processed_images/resnet50/PK-MED-082/PK-MED-082_box_001.png
+73,PK-MED-083,box,datasets/medicine_images/PK-MED-083/box/Eliquis 5 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-083/PK-MED-083_box_001.png
+74,PK-MED-084,box,datasets/medicine_images/PK-MED-084/box/Marevan 1 mg.jpg,datasets/processed_images/resnet50/PK-MED-084/PK-MED-084_box_001.png
+75,PK-MED-085,box,datasets/medicine_images/PK-MED-085/box/Marevan 3 mg.jpg,datasets/processed_images/resnet50/PK-MED-085/PK-MED-085_box_001.png
+76,PK-MED-086,box,datasets/medicine_images/PK-MED-086/box/Marevan 5 mg.jpg,datasets/processed_images/resnet50/PK-MED-086/PK-MED-086_box_001.png
+77,PK-MED-087,box,datasets/medicine_images/PK-MED-087/box/Pradaxa 75 mg.jpg,datasets/processed_images/resnet50/PK-MED-087/PK-MED-087_box_001.png
+78,PK-MED-088,box,datasets/medicine_images/PK-MED-088/box/Pradaxa 110 mg.jpg,datasets/processed_images/resnet50/PK-MED-088/PK-MED-088_box_001.png
+79,PK-MED-089,box,datasets/medicine_images/PK-MED-089/box/Pradaxa 150 mg.jpg,datasets/processed_images/resnet50/PK-MED-089/PK-MED-089_box_001.png
+80,PK-MED-090,box,datasets/medicine_images/PK-MED-090/box/Somazina 500 mg.jpg,datasets/processed_images/resnet50/PK-MED-090/PK-MED-090_box_001.png
+81,PK-MED-091,box,datasets/medicine_images/PK-MED-091/box/Nootropil 800 mg.jpg,datasets/processed_images/resnet50/PK-MED-091/PK-MED-091_box_001.png
+82,PK-MED-092,box,datasets/medicine_images/PK-MED-092/box/Nootropil 1200 mg.jpg,datasets/processed_images/resnet50/PK-MED-092/PK-MED-092_box_001.png
+83,PK-MED-094,box,datasets/medicine_images/PK-MED-094/box/Stir-Up 10 mg.jpg,datasets/processed_images/resnet50/PK-MED-094/PK-MED-094_box_001.png
+84,PK-MED-095,box,datasets/medicine_images/PK-MED-095/box/Exelon 1.5 mg.jpg,datasets/processed_images/resnet50/PK-MED-095/PK-MED-095_box_001.png
+85,PK-MED-096,box,datasets/medicine_images/PK-MED-096/box/Exelon 3 mg.jpg,datasets/processed_images/resnet50/PK-MED-096/PK-MED-096_box_001.png
+86,PK-MED-097,box,datasets/medicine_images/PK-MED-097/box/Exelon 4.5 mg.jpg,datasets/processed_images/resnet50/PK-MED-097/PK-MED-097_box_001.png
+87,PK-MED-098,box,datasets/medicine_images/PK-MED-098/box/Exelon 6 mg.jpg,datasets/processed_images/resnet50/PK-MED-098/PK-MED-098_box_001.png
+88,PK-MED-099,box,datasets/medicine_images/PK-MED-099/box/Contine 10 mg.jpg,datasets/processed_images/resnet50/PK-MED-099/PK-MED-099_box_001.png
+89,PK-MED-102,box,datasets/medicine_images/PK-MED-102/box/Reminyl 8 mg Extended-Release.jpg,datasets/processed_images/resnet50/PK-MED-102/PK-MED-102_box_001.png
+90,PK-MED-108,box,datasets/medicine_images/PK-MED-108/box/Rement 10 mg.webp,datasets/processed_images/resnet50/PK-MED-108/PK-MED-108_box_001.png
+91,PK-MED-110,box,datasets/medicine_images/PK-MED-110/box/Zexa 10mg.webp,datasets/processed_images/resnet50/PK-MED-110/PK-MED-110_box_001.png
+92,PK-MED-111,box,datasets/medicine_images/PK-MED-111/box/Riveme 1.5 mg.jpg,datasets/processed_images/resnet50/PK-MED-111/PK-MED-111_box_001.png
+93,PK-MED-112,box,datasets/medicine_images/PK-MED-112/box/Riveme 3 mg Capsule.png,datasets/processed_images/resnet50/PK-MED-112/PK-MED-112_box_001.png
+94,PK-MED-113,box,datasets/medicine_images/PK-MED-113/box/Lipitor 10 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-113/PK-MED-113_box_001.png
+95,PK-MED-114,box,datasets/medicine_images/PK-MED-114/box/Lipitor 20 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-114/PK-MED-114_box_001.png
+96,PK-MED-115,box,datasets/medicine_images/PK-MED-115/box/Lipitor 40 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-115/PK-MED-115_box_001.png
+97,PK-MED-116,box,datasets/medicine_images/PK-MED-116/box/Rovista 5 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-116/PK-MED-116_box_001.png
+98,PK-MED-117,box,datasets/medicine_images/PK-MED-117/box/Rovista 10 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-117/PK-MED-117_box_001.png
+99,PK-MED-118,box,datasets/medicine_images/PK-MED-118/box/Rovista 20 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-118/PK-MED-118_box_001.png
+100,PK-MED-119,box,datasets/medicine_images/PK-MED-119/box/Rovista 40 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-119/PK-MED-119_box_001.png
+101,PK-MED-120,box,datasets/medicine_images/PK-MED-120/box/Zocor 10 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-120/PK-MED-120_box_001.png
+102,PK-MED-121,box,datasets/medicine_images/PK-MED-121/box/Zocor 20 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-121/PK-MED-121_box_001.png
+103,PK-MED-122,box,datasets/medicine_images/PK-MED-122/box/Zocor 40 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-122/PK-MED-122_box_001.png
+104,PK-MED-123,box,datasets/medicine_images/PK-MED-123/box/Ezetrol 10 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-123/PK-MED-123_box_001.png
+105,PK-MED-124,box,datasets/medicine_images/PK-MED-124/box/Rosuvas-EZ 10 mg 10 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-124/PK-MED-124_box_001.png
+106,PK-MED-125,box,datasets/medicine_images/PK-MED-125/box/Rosuvas-EZ 20 mg 10 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-125/PK-MED-125_box_001.png
+107,PK-MED-126,box,datasets/medicine_images/PK-MED-126/box/Inegy 10 mg 20 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-126/PK-MED-126_box_001.png
+108,PK-MED-127,box,datasets/medicine_images/PK-MED-127/box/Inegy 10 mg 40 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-127/PK-MED-127_box_001.png
+109,PK-MED-128,box,datasets/medicine_images/PK-MED-128/box/Lipanthyl 145 mg Capsule.jpg,datasets/processed_images/resnet50/PK-MED-128/PK-MED-128_box_001.png
+110,PK-MED-129,box,datasets/medicine_images/PK-MED-129/box/Lipanthyl 200 mg Capsule.jpg,datasets/processed_images/resnet50/PK-MED-129/PK-MED-129_box_001.png
+111,PK-MED-130,box,datasets/medicine_images/PK-MED-130/box/Lopid 600 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-130/PK-MED-130_box_001.png
+112,PK-MED-131,box,datasets/medicine_images/PK-MED-131/box/Livalo 2 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-131/PK-MED-131_box_001.png
+113,PK-MED-132,box,datasets/medicine_images/PK-MED-132/box/Livalo 4 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-132/PK-MED-132_box_001.png
+114,PK-MED-133,box,datasets/medicine_images/PK-MED-133/box/Lipostat 20 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-133/PK-MED-133_box_001.png
+115,PK-MED-134,box,datasets/medicine_images/PK-MED-134/box/Lipostat 40 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-134/PK-MED-134_box_001.png
+116,PK-MED-138,box,datasets/medicine_images/PK-MED-138/box/Naprosyn 250 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-138/PK-MED-138_box_001.png
+117,PK-MED-139,box,datasets/medicine_images/PK-MED-139/box/Naprosyn 500 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-139/PK-MED-139_box_001.png
+118,PK-MED-140,box,datasets/medicine_images/PK-MED-140/box/Mobic 7.5 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-140/PK-MED-140_box_001.png
+119,PK-MED-141,box,datasets/medicine_images/PK-MED-141/box/Mobic 15 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-141/PK-MED-141_box_001.png
+120,PK-MED-142,box,datasets/medicine_images/PK-MED-142/box/Celebrex 100 mg Capsule.jpg,datasets/processed_images/resnet50/PK-MED-142/PK-MED-142_box_001.png
+121,PK-MED-143,box,datasets/medicine_images/PK-MED-143/box/Celebrex 200 mg Capsule.jpg,datasets/processed_images/resnet50/PK-MED-143/PK-MED-143_box_001.png
+122,PK-MED-144,box,datasets/medicine_images/PK-MED-144/box/Arcoxia 60 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-144/PK-MED-144_box_001.png
+123,PK-MED-145,box,datasets/medicine_images/PK-MED-145/box/Arcoxia 90 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-145/PK-MED-145_box_001.png
+124,PK-MED-146,box,datasets/medicine_images/PK-MED-146/box/Arcoxia 120 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-146/PK-MED-146_box_001.png
+125,PK-MED-147,box,datasets/medicine_images/PK-MED-147/box/Methotrexate 2.5 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-147/PK-MED-147_box_001.png
+126,PK-MED-148,box,datasets/medicine_images/PK-MED-148/box/Methotrexate 10 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-148/PK-MED-148_box_001.png
+127,PK-MED-149,box,datasets/medicine_images/PK-MED-149/box/Arava 10 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-149/PK-MED-149_box_001.png
+128,PK-MED-150,box,datasets/medicine_images/PK-MED-150/box/Arava 20 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-150/PK-MED-150_box_001.png
+129,PK-MED-151,box,datasets/medicine_images/PK-MED-151/box/Salazopyrin EN 500 mg Enteric-Coated Tablet.jpg,datasets/processed_images/resnet50/PK-MED-151/PK-MED-151_box_001.png
+130,PK-MED-152,box,datasets/medicine_images/PK-MED-152/box/Plaquenil 200 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-152/PK-MED-152_box_001.png
+131,PK-MED-153,box,datasets/medicine_images/PK-MED-153/box/Zyloric 100 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-153/PK-MED-153_box_001.png
+132,PK-MED-154,box,datasets/medicine_images/PK-MED-154/box/Zyloric 300 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-154/PK-MED-154_box_001.png
+133,PK-MED-155,box,datasets/medicine_images/PK-MED-155/box/Montiget 4 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-155/PK-MED-155_box_001.png
+134,PK-MED-156,box,datasets/medicine_images/PK-MED-156/box/Montiget 5 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-156/PK-MED-156_box_001.png
+135,PK-MED-157,box,datasets/medicine_images/PK-MED-157/box/Montiget 10 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-157/PK-MED-157_box_001.png
+136,PK-MED-158,box,datasets/medicine_images/PK-MED-158/box/Ventolin 2 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-158/PK-MED-158_box_001.png
+137,PK-MED-159,box,datasets/medicine_images/PK-MED-159/box/Ventolin 4 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-159/PK-MED-159_box_001.png
+138,PK-MED-161,box,datasets/medicine_images/PK-MED-161/box/Seretide100.jpg,datasets/processed_images/resnet50/PK-MED-161/PK-MED-161_box_001.png
+139,PK-MED-162,box,datasets/medicine_images/PK-MED-162/box/Seretide250.jpg,datasets/processed_images/resnet50/PK-MED-162/PK-MED-162_box_001.png
+140,PK-MED-163,box,datasets/medicine_images/PK-MED-163/box/Seretide.jpg,datasets/processed_images/resnet50/PK-MED-163/PK-MED-163_box_001.png
+141,PK-MED-166,box,datasets/medicine_images/PK-MED-166/box/Spiriva HandiHaler 18 mcg Capsule.jpg,datasets/processed_images/resnet50/PK-MED-166/PK-MED-166_box_001.png
+142,PK-MED-167,box,datasets/medicine_images/PK-MED-167/box/Theo-Dur 200 mg Extended-Release Tablet.jpg,datasets/processed_images/resnet50/PK-MED-167/PK-MED-167_box_001.png
+143,PK-MED-171,box,datasets/medicine_images/PK-MED-171/box/Zaditen 1 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-171/PK-MED-171_box_001.png
+144,PK-MED-172,box,datasets/medicine_images/PK-MED-172/box/Daxas 500 mcg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-172/PK-MED-172_box_001.png
+145,PK-MED-174,box,datasets/medicine_images/PK-MED-174/box/Lasix 20 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-174/PK-MED-174_box_001.png
+146,PK-MED-175,box,datasets/medicine_images/PK-MED-175/box/Lasix 40 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-175/PK-MED-175_box_001.png
+147,PK-MED-176,box,datasets/medicine_images/PK-MED-176/box/Renagel 800 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-176/PK-MED-176_box_001.png
+148,PK-MED-177,box,datasets/medicine_images/PK-MED-177/box/Caltrate 600 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-177/PK-MED-177_box_001.png
+149,PK-MED-178,box,datasets/medicine_images/PK-MED-178/box/Rocaltrol 0.25 mcg Softgel Capsule.jpg,datasets/processed_images/resnet50/PK-MED-178/PK-MED-178_box_001.png
+150,PK-MED-179,box,datasets/medicine_images/PK-MED-179/box/Rocaltrol 0.5 mcg Softgel Capsule.jpg,datasets/processed_images/resnet50/PK-MED-179/PK-MED-179_box_001.png
+151,PK-MED-181,box,datasets/medicine_images/PK-MED-181/box/Sodamint 600 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-181/PK-MED-181_box_001.png
+152,PK-MED-186,box,datasets/medicine_images/PK-MED-186/box/Febuget 40 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-186/PK-MED-186_box_001.png
+153,PK-MED-187,box,datasets/medicine_images/PK-MED-187/box/Febuget 80 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-187/PK-MED-187_box_001.png
+154,PK-MED-188,box,datasets/medicine_images/PK-MED-188/box/Burinex 1 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-188/PK-MED-188_box_001.png
+155,PK-MED-189,box,datasets/medicine_images/PK-MED-189/box/Burinex 5 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-189/PK-MED-189_box_001.png
+156,PK-MED-190,box,datasets/medicine_images/PK-MED-190/box/Risek 20 mg Capsule.jpg,datasets/processed_images/resnet50/PK-MED-190/PK-MED-190_box_001.png
+157,PK-MED-191,box,datasets/medicine_images/PK-MED-191/box/Risek 40 mg Capsule.jpg,datasets/processed_images/resnet50/PK-MED-191/PK-MED-191_box_001.png
+158,PK-MED-192,box,datasets/medicine_images/PK-MED-192/box/Nexum 20 mg Capsule.jpg,datasets/processed_images/resnet50/PK-MED-192/PK-MED-192_box_001.png
+159,PK-MED-193,box,datasets/medicine_images/PK-MED-193/box/Nexum 40 mg Capsule.jpg,datasets/processed_images/resnet50/PK-MED-193/PK-MED-193_box_001.png
+160,PK-MED-194,box,datasets/medicine_images/PK-MED-194/box/Zopent 20 mg Enteric-Coated Tablet.jpg,datasets/processed_images/resnet50/PK-MED-194/PK-MED-194_box_001.png
+161,PK-MED-195,box,datasets/medicine_images/PK-MED-195/box/Zopent 40 mg Enteric-Coated Tablet.jpg,datasets/processed_images/resnet50/PK-MED-195/PK-MED-195_box_001.png
+162,PK-MED-196,box,datasets/medicine_images/PK-MED-196/box/Rabeloc 10 mg Enteric-Coated Tablet.jpg,datasets/processed_images/resnet50/PK-MED-196/PK-MED-196_box_001.png
+163,PK-MED-197,box,datasets/medicine_images/PK-MED-197/box/Rabeloc 20 mg Enteric-Coated Tablet.jpg,datasets/processed_images/resnet50/PK-MED-197/PK-MED-197_box_001.png
+164,PK-MED-200,box,datasets/medicine_images/PK-MED-200/box/Famot 20 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-200/PK-MED-200_box_001.png
+165,PK-MED-201,box,datasets/medicine_images/PK-MED-201/box/Famot 40 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-201/PK-MED-201_box_001.png
+166,PK-MED-204,box,datasets/medicine_images/PK-MED-204/box/Motilium 10 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-204/PK-MED-204_box_001.png
+167,PK-MED-205,box,datasets/medicine_images/PK-MED-205/box/Ganaton 50 mg Tablet.jpg,datasets/processed_images/resnet50/PK-MED-205/PK-MED-205_box_001.png

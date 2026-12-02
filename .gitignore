@@ -4,3 +4,23 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .vscode/
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+
+# Dataset backups
+*_backup_*.xlsx
+
+# Downloaded model weights
+*.pth
+*.pdparams
+*.pdmodel
+*.pdiparams
+
+# Generated preprocessed images
+Laiba_AI_Models/datasets/processed_images/
