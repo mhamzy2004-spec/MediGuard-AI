@@ -44,3 +44,4 @@
 - **2026-12-03:** Batch B (the 8 spec screens plus a minimal profile) complete. Login and signup use the live API; doses, notifications and prescription reading use labelled demo data until G-01, G-02 and G-05 are resolved.
 - **2026-12-03:** The user rejected the first UI and supplied a redesign brief. Plan approved (D-039 to D-044). R1 is done: teal palette, four patient tabs, pinned header, and a Home built around one next-dose card. The backend and AI folders are untouched.
 - **2026-12-03:** Frontend work (P0, Batch A, Batch B, R1) committed on `feature/mehr-frontend`, merged into `feature/hamza-backend` and pushed, at the user's request.
+- **2026-12-03:** Added `README.md` at the root (whole project: setup, running backend, frontend and AI module) and rewrote `Mehr_Flutter_App/README.md` (running and developing the app).
