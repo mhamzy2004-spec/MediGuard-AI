@@ -1,0 +1,69 @@
+import 'dart:async';
+
+import 'package:dio/dio.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../config/env.dart';
+import '../storage/token_storage.dart';
+import 'api_exception.dart';
+
+/// Single HTTP client for the FastAPI backend (D-006). Attaches the bearer
+/// token, clears it on 401 (no refresh token exists, G-07), and turns every
+/// failure into an [ApiException].
+class ApiClient {
+  ApiClient({required String baseUrl, required TokenStorage tokens, Dio? dio})
+    : _dio =
+          dio ??
+          Dio(
+            BaseOptions(
+              baseUrl: baseUrl,
+              connectTimeout: const Duration(seconds: 10),
+              receiveTimeout: const Duration(seconds: 20),
+              contentType: Headers.jsonContentType,
+            ),
+          ) {
+    _dio.interceptors.add(
+      InterceptorsWrapper(
+        onRequest: (options, handler) async {
+          final token = await tokens.read();
+          if (token != null) options.headers['Authorization'] = 'Bearer $token';
+          handler.next(options);
+        },
+        onError: (error, handler) async {
+          if (error.response?.statusCode == 401) {
+            await tokens.clear();
+            _unauthorized.add(null);
+          }
+          handler.next(error);
+        },
+      ),
+    );
+  }
+
+  final Dio _dio;
+  final _unauthorized = StreamController<void>.broadcast();
+
+  /// Fires when the server rejects the token, so the session can end.
+  Stream<void> get unauthorized => _unauthorized.stream;
+
+  Future<dynamic> get(String path, {Map<String, dynamic>? query}) =>
+      _send(() => _dio.get<dynamic>(path, queryParameters: query));
+
+  Future<dynamic> post(String path, {Object? data}) =>
+      _send(() => _dio.post<dynamic>(path, data: data));
+
+  Future<dynamic> _send(Future<Response<dynamic>> Function() request) async {
+    try {
+      return (await request()).data;
+    } on DioException catch (error) {
+      throw ApiException.fromDio(error);
+    }
+  }
+}
+
+final apiClientProvider = Provider<ApiClient>(
+  (ref) => ApiClient(
+    baseUrl: Env.apiBaseUrl,
+    tokens: ref.watch(tokenStorageProvider),
+  ),
+);
