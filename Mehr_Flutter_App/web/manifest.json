@@ -1,12 +1,12 @@
 {
-    "name": "intelligent_medication_assistant",
-    "short_name": "intelligent_medication_assistant",
+    "name": "MediGuard AI",
+    "short_name": "MediGuard",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#F6F5FA",
+    "theme_color": "#5232B8",
+    "description": "Prescription and medication-adherence assistant.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
