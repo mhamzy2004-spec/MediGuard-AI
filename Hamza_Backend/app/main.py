@@ -1,7 +1,9 @@
 
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
+
 from app.db.database import engine
 from app.api.medicines import router as medicine_router
 from app.api.prescriptions import router as prescription_router
@@ -14,6 +16,18 @@ app = FastAPI(
     title="MediGuard AI",
     description="Intelligent Prescription and Medication Adherence Assistant",
     version="1.0.0"
+)
+
+# CORS configuration for Flutter frontend
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:3000",
+        "http://127.0.0.1:3000",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 app.include_router(medicine_router)

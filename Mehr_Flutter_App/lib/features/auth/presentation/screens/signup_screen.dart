@@ -16,8 +16,9 @@ import '../widgets/auth_layout.dart';
 import '../widgets/auth_switch_link.dart';
 import '../widgets/role_picker.dart';
 
-/// S5 Signup (doc/UI_DESIGN_SPEC.md §5). The backend does not sign new
-/// accounts in, so the session logs in right after registering.
+/// S5 Signup (doc/UI_DESIGN_SPEC.md §5).
+/// After successful registration, the user is redirected
+/// to the login screen for authentication.
 class SignupScreen extends ConsumerStatefulWidget {
   const SignupScreen({super.key, this.initialRole = UserRole.patient});
 
@@ -33,7 +34,9 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
   final _email = TextEditingController();
   final _password = TextEditingController();
   final _confirm = TextEditingController();
+
   late UserRole _role = widget.initialRole;
+
   bool _submitting = false;
   String? _error;
 
@@ -47,10 +50,12 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
 
   Future<void> _submit() async {
     if (_submitting || !_form.currentState!.validate()) return;
+
     setState(() {
       _submitting = true;
       _error = null;
     });
+
     try {
       await ref
           .read(sessionProvider.notifier)
@@ -60,25 +65,47 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
             password: _password.text,
             role: _role,
           );
+
+      if (!mounted) return;
+
+      // Display successful registration message.
+      ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+        const SnackBar(
+          content: Text('Account created successfully. Please log in.'),
+          backgroundColor: Colors.green,
+          duration: Duration(seconds: 4),
+        ),
+      );
+
+      // Redirect to login instead of automatic login.
+      context.go(Routes.login);
     } on ApiException catch (e) {
       final message = e.kind == ApiErrorKind.conflict
           ? 'An account with this email already exists. Log in instead.'
           : e.message;
-      if (mounted) setState(() => _error = message);
+
+      if (mounted) {
+        setState(() => _error = message);
+      }
     } finally {
-      if (mounted) setState(() => _submitting = false);
+      if (mounted) {
+        setState(() => _submitting = false);
+      }
     }
   }
 
   @override
   Widget build(BuildContext context) {
     const gap = SizedBox(height: AppSpacing.md);
+
     return AuthLayout(
       title: 'Create account',
       subtitle: 'It takes a minute. You can add your prescription next.',
       children: [
         RolePicker(value: _role, onChanged: (r) => setState(() => _role = r)),
+
         const SizedBox(height: AppSpacing.lg),
+
         Form(
           key: _form,
           child: AutofillGroup(
@@ -92,7 +119,9 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
                   textInputAction: TextInputAction.next,
                   autofillHints: const [AutofillHints.name],
                 ),
+
                 gap,
+
                 AppTextField(
                   label: 'Email',
                   controller: _email,
@@ -101,7 +130,9 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
                   textInputAction: TextInputAction.next,
                   autofillHints: const [AutofillHints.email],
                 ),
+
                 gap,
+
                 PasswordField(
                   label: 'Password',
                   controller: _password,
@@ -109,7 +140,9 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
                   textInputAction: TextInputAction.next,
                   autofillHints: const [AutofillHints.newPassword],
                 ),
+
                 gap,
+
                 PasswordField(
                   label: 'Confirm password',
                   controller: _confirm,
@@ -123,17 +156,22 @@ class _SignupScreenState extends ConsumerState<SignupScreen> {
             ),
           ),
         ),
+
         if (_error != null) ...[
           gap,
           NoticeBanner(message: _error!, tone: NoticeTone.error),
         ],
+
         const SizedBox(height: AppSpacing.xl),
+
         AppButton(
           label: 'Create account',
           isLoading: _submitting,
           onPressed: _submit,
         ),
+
         gap,
+
         AuthSwitchLink(
           question: 'Already have an account?',
           action: 'Log in',

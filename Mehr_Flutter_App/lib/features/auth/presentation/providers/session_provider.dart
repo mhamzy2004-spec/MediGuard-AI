@@ -12,34 +12,43 @@ import '../../data/user.dart';
 
 final authRepositoryProvider = Provider<AuthRepository>((ref) {
   if (ref.watch(demoModeProvider)) return DemoAuthRepository();
+
   return ApiAuthRepository(
     ref.watch(apiClientProvider),
     ref.watch(tokenStorageProvider),
   );
 });
 
-/// The signed-in user, or null (D-007). The router redirects on changes.
+/// The signed-in user, or null (D-007).
+/// The router redirects when the authentication state changes.
 ///
-/// [login] and [register] only change state on success; errors are thrown
-/// to the calling screen, which shows them inline.
+/// Registration creates an account without automatically signing in.
+/// Login authenticates the user and updates the session state.
+/// Errors are passed to the calling screen.
 class SessionNotifier extends AsyncNotifier<User?> {
   AuthRepository get _repo => ref.read(authRepositoryProvider);
 
   @override
   Future<User?> build() async {
     final repo = ref.watch(authRepositoryProvider);
+
     final sub = repo.sessionExpired.listen(
       (_) => state = const AsyncData(null),
     );
+
     ref.onDispose(sub.cancel);
+
     return repo.restore();
   }
 
+  // Login and establish an authenticated session.
   Future<void> login(String email, String password) async {
     final user = await _repo.login(email: email, password: password);
+
     state = AsyncData(user);
   }
 
+  // Register a new account without automatic login.
   Future<void> register({
     required String fullName,
     required String email,
@@ -52,11 +61,15 @@ class SessionNotifier extends AsyncNotifier<User?> {
       password: password,
       role: role,
     );
-    await login(email, password);
+
+    // The signup screen redirects the user to login.
+    // No automatic login or JWT generation here.
   }
 
+  // Clear the authentication token and session.
   Future<void> logout() async {
     await _repo.logout();
+
     state = const AsyncData(null);
   }
 }
