@@ -1,0 +1,169 @@
+drug_id,medicine_name,image_path,sha256,feature_index,execution_time_seconds
+PK-MED-001,Glucophage 500 mg Tablet,datasets/medicine_images/PK-MED-001/box/glucophage-500mg-tab-50s__2.webp,36bc79580eefe2b4e442195cb5543a9383af93259c27197a7deeced9b533795b,0,0.13514759999816306
+PK-MED-002,Glucophage 850 mg Tablet,datasets/medicine_images/PK-MED-002/box/glucophage-850mg-tab-50s__2.jfif,f3cb963b67ccc50a1e175f9c8fbb90272f19addda38ba57fb016db8e2f587c33,1,0.11735610000323504
+PK-MED-003,Glucophage 1000 mg Tablet,datasets/medicine_images/PK-MED-003/box/glucophage-1000mg-tab-50s__2.webp,aa3c1e92b06d6941aa73533effe69aa13c863907a22d3d8a9ddea0429ea2798f,2,0.2704038000010769
+PK-MED-004,Getryl 1 mg Tablet,datasets/medicine_images/PK-MED-004/box/getryl 1mg.jfif,bd680b9c532626a39d2d6a229920502bed65380082477cb8a595d64ce197c047,3,0.12392509999335743
+PK-MED-005,Getryl 2 mg Tablet,datasets/medicine_images/PK-MED-005/box/getryl 2mg.jpg,54a825e1ebcb820b5a5cc19b3ab3748a0a870d08c794faf45f7c00b4c04bd30c,4,0.2975520999971195
+PK-MED-006,Getryl 3 mg Tablet,datasets/medicine_images/PK-MED-006/box/getryl 3mg.jfif,7f053d6b7b23bef85a7d24e48df0b9f5906e9089b7603de7c28f1f3023a59778,5,0.11759110000275541
+PK-MED-007,Getryl 4 mg Tablet,datasets/medicine_images/PK-MED-007/box/getryl 4mg.jfif,aa82a25cc3092108723851c28e5a7ce282438bedaf5748c217043871877078a3,6,0.11024650000035763
+PK-MED-008,Trevia 25 mg Tablet,datasets/medicine_images/PK-MED-008/box/trevia 25mg.jpg,505520116c23e8dd5f99746a65656d2c34b5b04d8724f65f90100a0e22681c16,7,0.11172440000518691
+PK-MED-009,Trevia 50 mg Tablet,datasets/medicine_images/PK-MED-009/box/trevia 50mg.jfif,dbcaed59387b0413a2d092c0ccbc941f6b42a6bacee021d1b35b23abe27375b4,8,0.11426719999872148
+PK-MED-010,Trevia 100 mg Tablet,datasets/medicine_images/PK-MED-010/box/trevia 100mg.jfif,035ece8dc79884d592ea56e2ac6fb5cb321f250fc4c6c4159d5d6a60cae32d83,9,0.10421290000522276
+PK-MED-011,Treviamet 50 mg / 500 mg Tablet,datasets/medicine_images/PK-MED-011/box/treviamet-tab-50-500-mg.webp,b7c5e1d614497b139a113ef8111f00ed9cb4a2c4f3eeaee2c84d138e2bfefaee,10,0.11566640000091866
+PK-MED-013,Treviamet 50 mg / 1000 mg Tablet,datasets/medicine_images/PK-MED-013/box/Treviamet-50mg1000mg_1-scaled.jpg,72a99630704eb295d7c5d0ff7b54c13f609371ceb7e25c42b26e123f8a1d0913,11,0.3407618999990518
+PK-MED-014,Jardiance 10 mg Tablet,datasets/medicine_images/PK-MED-014/box/jardiance 10mg.jfif,1f0a650148b4c8a5a2a75b19f5e72b02472142ab21a389b7dea2b0b8e05af772,12,0.11653469999873778
+PK-MED-015,Jardiance 25 mg Tablet,datasets/medicine_images/PK-MED-015/box/jardiance 25mg.jfif,b354a9c6033660c13bf599385f2ffc6d4ffda8796ed5ee70931efe97ae7664d4,13,0.12469670000427868
+PK-MED-016,Forxiga 5 mg Tablet,datasets/medicine_images/PK-MED-016/box/forxiga 5mg.jfif,e2956e17376d4fec54c463ab7fff36fdbece07567c8560a8602c76da9b5d7608,14,0.18005499999708263
+PK-MED-017,Forxiga 10 mg Tablet,datasets/medicine_images/PK-MED-017/box/Forxiga 10 mg Tablet.jfif,89d4eb72a9cf0ea07b9b2ce0448ca53c65667ed1af6a1348f1974b151c9a23c0,15,0.10300390000338666
+PK-MED-018,Diamicron MR 30 mg Extended-Release Tablet,datasets/medicine_images/PK-MED-018/box/Diamicron MR 30 mg Extended-Release Tablet.jfif,d384b666d4a474765b8533155d86812b9eb0ca8056fd9fe104b3ed67c51c2caf,16,0.10272139999869978
+PK-MED-019,Diamicron MR 60 mg Extended-Release Tablet,datasets/medicine_images/PK-MED-019/box/Diamicron MR 60 mg Extended-Release Tablet.jfif,1aed7251e0d1a5258fa024b7815f291a4f397897e255204577d610d77e835424,17,0.13897820000420325
+PK-MED-020,Galvus 50 mg Tablet,datasets/medicine_images/PK-MED-020/box/Galvus 50 mg Tablet.jfif,5de5e7f3563ada44b1060de0797a8e415d84c720d07fa5de78beadd7ae7f23c7,18,0.12430760000279406
+PK-MED-021,Zolid 15 mg Tablet,datasets/medicine_images/PK-MED-021/box/Zolid 15 mg Tablet.jfif,367c561ecff062be4adfaad2c7a3ba3661911d936e292a533164be500da7d2ce,19,0.12351839999610092
+PK-MED-022,Zolid 30 mg Tablet,datasets/medicine_images/PK-MED-022/box/Zolid 30 mg Tablet.jfif,234d425713e8a558be364453e8864a9331ed19ead00f3c02b282593ca16ba49f,20,0.16641879999951925
+PK-MED-023,Trajenta 5 mg Tablet,datasets/medicine_images/PK-MED-023/box/Trajenta 5 mg Tablet.jfif,fd69e40fc4dda5d03e46314fba0f9e08647b13ed19f08014f15d4614ae43ac28,21,0.16572290000476642
+PK-MED-024,Norvasc 5 mg Tablet,datasets/medicine_images/PK-MED-024/box/Norvasc 5 mg Tablet.png,98f36968a6872fb8ae0ff9b8a0d4e7961d1fbaff05ee83cd1c7d65e687f42189,22,0.1240990000005695
+PK-MED-025,Norvasc 10 mg Tablet,datasets/medicine_images/PK-MED-025/box/Norvasc 10 mg Tablet.png,a1458f852cfbc64bef167e15af73c41f26138003d8b957450dd7b9157b79d652,23,0.10876139999891166
+PK-MED-026,Eziday 25 mg Tablet,datasets/medicine_images/PK-MED-026/box/Eziday 25 mg Tablet.jfif,de3d7f24303ec8cacd212455f1a46f4564c0a9740133cfbb86c1189a5ba05a70,24,0.11425210000015795
+PK-MED-027,Eziday 50 mg Tablet,datasets/medicine_images/PK-MED-027/box/Eziday 50 mg Tablet.jfif,8c1c6854a40dc582c437bf09ea7f1e767c3f0cd71912fc09367f97640629f457,25,0.12829060000512982
+PK-MED-028,Eziday 100 mg Tablet,datasets/medicine_images/PK-MED-028/box/Eziday 100 mg Tablet.png,14861442b49e8934e974371568a0ffac1db9499791d2b51d2cf8829d862e6420,26,0.24445350000314647
+PK-MED-029,Co-Diovan 80 mg / 12.5 mg Tablet,datasets/medicine_images/PK-MED-029/box/Co-Diovan 80 mg _12.5 mg Tablet.jpg,dd5d0b6fce6f3fa0aaa86620253954bbdeb8a8ab9234433ad796b8bd21a21b83,27,0.10915390000445768
+PK-MED-030,Co-Diovan 160 mg / 12.5 mg Tablet,datasets/medicine_images/PK-MED-030/box/Co-Diovan 160 mg_12.5 mg Tablet.jfif,a104c364dfd5ae950fe20086154304fd0567778352f051e4d47f6ac6bb7b1dc9,28,0.139707800000906
+PK-MED-031,Co-Diovan 160 mg / 25 mg Tablet,datasets/medicine_images/PK-MED-031/box/Co-Diovan 160 mg_25 mg Tablet.jfif,0b85a1028b45329c28ed0b5defd77a650c48f8470d70ffff2650413adf73b6f1,29,0.13907060000201454
+PK-MED-032,Concor 2.5 mg Tablet,datasets/medicine_images/PK-MED-032/box/Concor 2.5 mg Tablet.jfif,2ae4c84ecaf35c27e855860503de66319c351cf91b03190ec3fc378a430a55e9,30,0.11747509999986505
+PK-MED-033,Concor 5 mg Tablet,datasets/medicine_images/PK-MED-033/box/Concor 5 mg Tablet.jfif,4cf1d21934a5587c30b795b73c814fe9631bac701ae0e79dc45b1754cf41c605,31,0.11128430000098888
+PK-MED-034,Concor 10 mg Tablet,datasets/medicine_images/PK-MED-034/box/Concor 10 mg Tablet.jfif,0fdfa6ed8fbeab516784afcbab77edc87f1d6b9c713b14c8698f7ac6568b737d,32,0.10396929999842541
+PK-MED-035,Micardis 40 mg Tablet,datasets/medicine_images/PK-MED-035/box/Micardis 40 mg Tablet.jfif,840bf4fae989e27045bfec0d85466841e31df47aa4c0a1657c9b260e5c73bb39,33,0.11284709999745246
+PK-MED-036,Micardis 80 mg Tablet,datasets/medicine_images/PK-MED-036/box/Micardis 80 mg Tablet.jfif,3a67ef7134f71eb7e2a32ed58343f465182101b2c300e811fa59f36c2f2371a0,34,0.19175710000126855
+PK-MED-037,Tritace 2.5 mg Tablet,datasets/medicine_images/PK-MED-037/box/Tritace 2.5 mg Tablet.jfif,ae1a7b42515721e54320e2c939a53d6d2aa628b294307db1f2430a422215eafc,35,0.12140289999661036
+PK-MED-038,Tritace 5 mg Tablet,datasets/medicine_images/PK-MED-038/box/Tritace 5 mg Tablet.png,0c0588dcab556f8814ee1f6240504efca65f5cb9318bfdf4f7f0752fcd56d4a9,36,0.11423750000540167
+PK-MED-039,Tritace 10 mg Tablet,datasets/medicine_images/PK-MED-039/box/Tritace 10 mg Tablet.jfif,fa8ec0abcdd761c41c97eea951a851e1ba73bd61c3d11a940fbc4de6894037ff,37,0.10731659999873955
+PK-MED-040,Tenormin 25 mg Tablet,datasets/medicine_images/PK-MED-040/box/Tenormin 25 mg Tablet.jfif,84d86fef82df5c3f118e0f7d7ff67963503cb544aecfc6c69fb94cf666d14260,38,0.11217419999593403
+PK-MED-041,Tenormin 50 mg Tablet,datasets/medicine_images/PK-MED-041/box/Tenormin 50 mg Tablet.jfif,bf2a38e06aaf642620cf33eb4d8b33ce5e502145e33d42b8d409a0f85cd5e64f,39,0.12231009999959497
+PK-MED-042,Tenormin 100 mg Tablet,datasets/medicine_images/PK-MED-042/box/Tenormin 100 mg Tablet.jfif,899f6c0df0c72fc4427212c640017c04f6f20a01df1fc467b3671263c650f30a,40,0.11158839999552583
+PK-MED-043,Zestril 5 mg Tablet,datasets/medicine_images/PK-MED-043/box/Zestril 5 mg Tablet.jfif,ad9f9f9639745ab4e2eaaa986c8cc6fe5dc3f5303bfa3d0de784cb1af0800e3f,41,0.10787729999719886
+PK-MED-044,Zestril 10 mg Tablet,datasets/medicine_images/PK-MED-044/box/Zestril 10 mg Tablet.jfif,9f050b9a4ea5d92f2baac47f9e3a63821fd7293e82d4077541f58a51a7a697d1,42,0.1430264999944484
+PK-MED-045,Zestril 20 mg Tablet,datasets/medicine_images/PK-MED-045/box/Zestril 20 mg Tablet.jfif,727ecf9793de44944fd2043d418e99104ea0e61015fca9346ddea0ceda0cfec7,43,0.11552720000327099
+PK-MED-046,Byscard 2.5 mg Tablet,datasets/medicine_images/PK-MED-046/box/Byscard 2.5 mg Tablet.jfif,9f91405f7fe56941a15e2b078313dadda498cb692dd5d9a4012a678c5e6ef08c,44,0.1351384000008693
+PK-MED-047,Byscard 5 mg Tablet,datasets/medicine_images/PK-MED-047/box/Byscard 5 mg Tablet.jfif,60b571cc840eb77e9004210e8bef228a359f8f94367f45d568fbd92ce6946b54,45,0.16564020000078017
+PK-MED-048,Aldomet 250 mg Tablet,datasets/medicine_images/PK-MED-048/box/Aldomet 250 mg Tablet.jfif,596d6a6d6ed01c23f76673a841c5f491f0e731773c7a3eb00b46d2de5413bbd4,46,0.12818410000181757
+PK-MED-049,Aldomet 500 mg Tablet,datasets/medicine_images/PK-MED-049/box/Aldomet 500 mg Tablet.jfif,c4eaa0eb1b71bcebde775d46792e20903726aeedb325ab5c1f501f4e39cdb6ea,47,0.13695560000633122
+PK-MED-055,Monis 60 mg Extended-Release Tablet,datasets/medicine_images/PK-MED-055/box/Monis 60 mg Extended-Release Tablet.jfif,3b23b2bb4f1b47df5cbf8083442fbaca70197aa644d0cb8dbab345da0aa5400c,48,0.1209755999952904
+PK-MED-057,Lanoxin 0.25 mg Tablet,datasets/medicine_images/PK-MED-057/box/Lanoxin 0.25 mg Tablet.jfif,85308f145d5a00c09b39a08c3574574d2843be752037db240d17cf7e3dcff1d1,49,0.11599399999977322
+PK-MED-058,Cordarone 100 mg Tablet,datasets/medicine_images/PK-MED-058/box/Cordarone 100 mg Tablet.jfif,869b729551a3cf3767729aa8caf528d441bb21df468b4178dda2f04709fc0291,50,0.1150675999961095
+PK-MED-059,Cordarone 200 mg Tablet,datasets/medicine_images/PK-MED-059/box/Cordarone 200 mg Tablet.jfif,519c4bac84239fb981a34d1dfda4d731335cb3ea6a311377ae732cfce964e1f1,51,0.12578779999603285
+PK-MED-060,Coralan 5 mg Tablet,datasets/medicine_images/PK-MED-060/box/Coralan 5 mg Tablet.jfif,5794e22f2e9df7d9ceb0b1f2d2ed543511c5d29e620f0e754cf26b15ddacd57f,52,0.11220170000160579
+PK-MED-061,Coralan 7.5 mg Tablet,datasets/medicine_images/PK-MED-061/box/Coralan 7.5 mg Tablet.jfif,e636e7ba6ca2a42f0dd107448d62cc5ae67acdb20aec8cb0825a5b8a8883c739,53,0.11397940000460949
+PK-MED-062,Carveda 3.125 mg Tablet,datasets/medicine_images/PK-MED-062/box/Carveda 3.125 mg Tablet.jfif,65043eac27992936c8167cc25b0d40efce52490cc4cabf47c4bcf90c6a92b293,54,0.12242569999943953
+PK-MED-063,Carveda 6.25 mg Tablet,datasets/medicine_images/PK-MED-063/box/Carveda 6.25 mg Tablet.jfif,2fe0561ee2ade959fab9201c27aaff16096ded5dbfb51966f2600ec7dbafe187,55,0.19140150000021094
+PK-MED-064,Carveda 12.5 mg Tablet,datasets/medicine_images/PK-MED-064/box/Carveda 12.5 mg Tablet.jfif,17e7e73f2c2ca912fc81d84aeca30090086ad5bb263e3b7f1a1544ce7e7a11ef,56,0.11480460000166204
+PK-MED-065,Carveda 25 mg Tablet,datasets/medicine_images/PK-MED-065/box/Carveda 25 mg Tablet.jfif,0f48ca7da73e5e075a9cac57089c39a0a7c9a0a3869ac217df5412bc41fa4def,57,0.11729290000221226
+PK-MED-066,Aldactone 25 mg Tablet,datasets/medicine_images/PK-MED-066/box/Aldactone 25 mg Tablet.jfif,ea472249dbeb462e0e3230da01f84ae88261205a61a8fe5f943d965c65dc0167,58,0.10014480000245385
+PK-MED-067,Aldactone 50 mg Tablet,datasets/medicine_images/PK-MED-067/box/Aldactone 50 mg Tablet.jfif,d19340fa3fdbe732f2707d4f9d29af9458915c7a197c5da876d476148369bc5a,59,0.11518430000433
+PK-MED-068,Aldactone 100 mg Tablet,datasets/medicine_images/PK-MED-068/box/Aldactone 100 mg Tablet.jfif,ab1f774c685a88364cfaf0c3c3b75a0589668bcdf67db8921bff2c61bd4e4abd,60,0.11327939999318914
+PK-MED-070,Isoket 10 mg Tablet,datasets/medicine_images/PK-MED-070/box/Isoket 10 mg Tablet.jfif,571be46afd1047a0e8e8389981871b3fe278f6ab13446551d0039c71b603ac1f,61,0.11594920000061393
+PK-MED-071,Isoket 20 mg Tablet,datasets/medicine_images/PK-MED-071/box/Isoket 20 mg Tablet.jfif,2b02337412a6362a90744b0ba9507a350e123b627ad70d1b7cb9ac665c87ce49,62,0.10643880000134232
+PK-MED-072,Loprin 75 mg Enteric-Coated Tablet,datasets/medicine_images/PK-MED-072/box/Loprin 75 mg Enteric-Coated Tablet.jfif,2791f2b3521ba27135e201f260a6e2b15022b61bab4731137710daf3c86ee62a,63,0.10901680000097258
+PK-MED-074,Lowplat 75 mg Tablet,datasets/medicine_images/PK-MED-074/box/Lowplat 75 mg Tablet.jfif,bbfabf28b32914fa6a9a0c5cb43d42e394c97242864157a910513831e4024d5b,64,0.10089570000127424
+PK-MED-075,Lowplat Plus 75 mg / 75 mg Tablet,datasets/medicine_images/PK-MED-075/box/Lowplat Plus 75 mg _75 mg Tablet.webp,433fec45f60eaf75e743e2bb3c33419dd80a400c1dfb45e7b74618935bad5577,65,0.16999399999622256
+PK-MED-076,Lowplat Plus 75 mg / 150 mg Tablet,datasets/medicine_images/PK-MED-076/box/Lowplat Plus 75-150mg.webp,e00bcd1ff8d19b303561ec00f3fd0c4bbe4f8124a2e4f78db6048965074fb448,66,0.15646729999571107
+PK-MED-077,Brilinta 60 mg Tablet,datasets/medicine_images/PK-MED-077/box/Brilinta-60mg.jpg,35a4779a8e9e9fa405cfa199a179f97947a91349165d39a7f3b45bd5568f016a,67,0.15144010000221897
+PK-MED-078,Brilinta 90 mg Tablet,datasets/medicine_images/PK-MED-078/box/Brilinta 90 mg.jpg,abee9acde0d22021110b63eca6be72fa43a4603f9e6bd9a9b7eac2e01a2bf6d0,68,0.11377229999925476
+PK-MED-079,Xarelto 10 mg Tablet,datasets/medicine_images/PK-MED-079/box/Xarelto 10 mg.jpg,a452e4a1fdfb73fbaf39fad860dd32ddfe051cb84d034d9d66ff97ee5f4ea32b,69,0.12595770000189077
+PK-MED-080,Xarelto 15 mg Tablet,datasets/medicine_images/PK-MED-080/box/Xarelto 15 mg.jpg,d53346511639a69c62dacdaf11c612ef4dc61428878428741e1a2609ed8501dd,70,0.1519696000032127
+PK-MED-081,Xarelto 20 mg Tablet,datasets/medicine_images/PK-MED-081/box/Xarelto 20 mg.jpg,c70f6bbccc79e5a77b88bfbf5336a50675ec8984f1e0249b3f6bd3b42a4781d8,71,0.1462071999994805
+PK-MED-082,Eliquis 2.5 mg Tablet,datasets/medicine_images/PK-MED-082/box/Eliquis 2.5 mg.jpg,66b05f0aabd50d6810b5b1cf309daa8bcd4e4695cc9ddcc30f6eef5f83fc321b,72,0.1404201000041212
+PK-MED-083,Eliquis 5 mg Tablet,datasets/medicine_images/PK-MED-083/box/Eliquis 5 mg Tablet.jpg,1f39a21bead7ae84262a37bf20c73a67d37b681d885dbcfbc5bacfe6dbace839,73,0.12309190000087256
+PK-MED-084,Marevan 1 mg Tablet,datasets/medicine_images/PK-MED-084/box/Marevan 1 mg.jpg,ac4c16e15196ca3ad257eb974cd542b7f67b9a24a6839802eafe02bb432fda96,74,0.13598750000528526
+PK-MED-085,Marevan 3 mg Tablet,datasets/medicine_images/PK-MED-085/box/Marevan 3 mg.jpg,b755fde67b8f9f75b979037900a300940e8e8a0c3ff864bf0a78ae3121bf3455,75,0.10760940000182018
+PK-MED-086,Marevan 5 mg Tablet,datasets/medicine_images/PK-MED-086/box/Marevan 5 mg.jpg,d5a92549f90f8b915d7c1527bd46810b4ea85910a685481bde6578d02335d7e8,76,0.12238250000518747
+PK-MED-087,Pradaxa 75 mg Capsule,datasets/medicine_images/PK-MED-087/box/Pradaxa 75 mg.jpg,666d63a5dedc338620e755a5d0a8fdeace84156ea6aa573e545662f6d883564f,77,0.19022099999710917
+PK-MED-088,Pradaxa 110 mg Capsule,datasets/medicine_images/PK-MED-088/box/Pradaxa 110 mg.jpg,88e6458d3c700d5eca7c45d7c1b7cf6a07ffc50035f7ee89d5fc2bfcd7f96ad6,78,0.11113330000080168
+PK-MED-089,Pradaxa 150 mg Capsule,datasets/medicine_images/PK-MED-089/box/Pradaxa 150 mg.jpg,15562ff9ff5cee88d3159cdebbd8a6598fb2bb490a69cdd34e4597ed76bef10a,79,0.1189206000053673
+PK-MED-090,Somazina 500 mg Tablet,datasets/medicine_images/PK-MED-090/box/Somazina 500 mg.jpg,f33aaf153e7c673df6bcce61228023f17df1b9028f65c0353b79b8dfe934880e,80,0.10524919999443227
+PK-MED-091,Nootropil 800 mg Tablet,datasets/medicine_images/PK-MED-091/box/Nootropil 800 mg.jpg,190466461581a97edffae11e7d23ea5292181052e419b8268b169679fbb99e7c,81,0.11875800000416348
+PK-MED-092,Nootropil 1200 mg Tablet,datasets/medicine_images/PK-MED-092/box/Nootropil 1200 mg.jpg,a54ba23eac914081c6ea35bba2b39e174b0edf0ee78825c033801dc8b6f8282a,82,0.11422080000193091
+PK-MED-094,Stir-Up 10 mg Tablet,datasets/medicine_images/PK-MED-094/box/Stir-Up 10 mg.jpg,6a63a78600a41983d95643c7a3d7498f93a27d1a17757f57234494f020519096,83,0.10715319999872008
+PK-MED-095,Exelon 1.5 mg Capsule,datasets/medicine_images/PK-MED-095/box/Exelon 1.5 mg.jpg,abb114ba636f15ce8a47bc0da6f2dc2947b5e5a0e26372b68c29b07344757cb1,84,0.11706499999854714
+PK-MED-096,Exelon 3 mg Capsule,datasets/medicine_images/PK-MED-096/box/Exelon 3 mg.jpg,e145dff24b8e64649746f0bcb1e45c7b65889194a34d0915e4fe391f26f5cbb7,85,0.10763639999640873
+PK-MED-097,Exelon 4.5 mg Capsule,datasets/medicine_images/PK-MED-097/box/Exelon 4.5 mg.jpg,c3e95e7cb450748bd42fe35a689cbabe639cea9f716be48ef3bc2126833c3e3e,86,0.1100157000037143
+PK-MED-098,Exelon 6 mg Capsule,datasets/medicine_images/PK-MED-098/box/Exelon 6 mg.jpg,90f1823b84b6aa51801606fdb24187d6413feaba19ffbc38cf2d0c6c4165f91a,87,0.10051940000266768
+PK-MED-099,Contine 10 mg Tablet,datasets/medicine_images/PK-MED-099/box/Contine 10 mg.jpg,d2768d36a2bf22e87151f3a8f8bf971a596bd01a1b4ce779f0c632b0fee8990e,88,0.11000659999990603
+PK-MED-102,Reminyl 8 mg Extended-Release Capsule,datasets/medicine_images/PK-MED-102/box/Reminyl 8 mg Extended-Release.jpg,173cf7f0d6cf3915eeb86080d403519520305e5cb4b193411de7788ac2008543,89,0.10407049999776063
+PK-MED-108,Rement 10 mg Tablet,datasets/medicine_images/PK-MED-108/box/Rement 10 mg.webp,fbcc8e354f9ef1e5cbd302360e787f3974277879d0221110807a7c60900b4657,90,0.11137559999770019
+PK-MED-110,Zexa 10 mg Tablet,datasets/medicine_images/PK-MED-110/box/Zexa 10mg.webp,bf5c9d658cc0fbde5dea583fa761b62f105c35a99bf01563a3c6ab3ceff2594c,91,0.15651209999487037
+PK-MED-111,Riveme 1.5 mg Capsule,datasets/medicine_images/PK-MED-111/box/Riveme 1.5 mg.jpg,1e00c84f89d44bca5118795e5b2f7ffa887e9322b928f4dd2b261dacb547bfdf,92,0.11840400000073714
+PK-MED-112,Riveme 3 mg Capsule,datasets/medicine_images/PK-MED-112/box/Riveme 3 mg Capsule.png,58034ec3212b3d9502d5764c8bb8805661cb76057de8ec8854fc3e9187efd5c1,93,0.16905770000448683
+PK-MED-113,Lipitor 10 mg Tablet,datasets/medicine_images/PK-MED-113/box/Lipitor 10 mg Tablet.jpg,0d7ffec2824664cd516ebafa21f4d079d7ae3b43ea16563b5075beaf5593bcc9,94,0.11098599999968428
+PK-MED-114,Lipitor 20 mg Tablet,datasets/medicine_images/PK-MED-114/box/Lipitor 20 mg Tablet.jpg,10e7e5af9455e00c865660168a9e31ae205727a1deb4e83644eab111af2f7984,95,0.1346168000018224
+PK-MED-115,Lipitor 40 mg Tablet,datasets/medicine_images/PK-MED-115/box/Lipitor 40 mg Tablet.jpg,ad5f647050b220f4fa206a019e94a1cf7d6f37a4f77b53a55a8fb189a6ffece2,96,0.15037039999879198
+PK-MED-116,Rovista 5 mg Tablet,datasets/medicine_images/PK-MED-116/box/Rovista 5 mg Tablet.jpg,be0450de5cdc223cb3eb5d87b6ca033782b9f711cc7f68be77f0c3238a51558a,97,0.17122969999763882
+PK-MED-117,Rovista 10 mg Tablet,datasets/medicine_images/PK-MED-117/box/Rovista 10 mg Tablet.jpg,d68c9a4c2395843860b59e05a49c762e6bde2da75c65d3386bd60e85682df3b9,98,0.1380185000016354
+PK-MED-118,Rovista 20 mg Tablet,datasets/medicine_images/PK-MED-118/box/Rovista 20 mg Tablet.jpg,81214e9849d69ced66ba794903db14d355453ab260aa9cc657c8efa3c1c819cd,99,0.17806519999430748
+PK-MED-119,Rovista 40 mg Tablet,datasets/medicine_images/PK-MED-119/box/Rovista 40 mg Tablet.jpg,a8d374b403cf975e8da7f661384b97f7e2b68e8ebc33905975bed7e0e18aff80,100,0.11867760000313865
+PK-MED-120,Zocor 10 mg Tablet,datasets/medicine_images/PK-MED-120/box/Zocor 10 mg Tablet.jpg,f5ae132a074c999e3185bb39dc7182c97e05074e7f0e69e5329f712fe0ad69e3,101,0.13319719999708468
+PK-MED-121,Zocor 20 mg Tablet,datasets/medicine_images/PK-MED-121/box/Zocor 20 mg Tablet.jpg,63302ccc1399948403111fc1013c09f046bd3b566bcbd640b6dbc61e7685aea8,102,0.11004539999703411
+PK-MED-122,Zocor 40 mg Tablet,datasets/medicine_images/PK-MED-122/box/Zocor 40 mg Tablet.jpg,6c9fb804f08c11410757f100ea7ac3aab14e0ab8901567bdfd138679cf172781,103,0.1129192999942461
+PK-MED-123,Ezetrol 10 mg Tablet,datasets/medicine_images/PK-MED-123/box/Ezetrol 10 mg Tablet.jpg,d1db88adfd54cd1073ddd2995ccaeddd7bc026e97b1870290977267bb20699e5,104,0.10454699999536388
+PK-MED-124,Rosuvas-EZ 10 mg / 10 mg Tablet,datasets/medicine_images/PK-MED-124/box/Rosuvas-EZ 10 mg 10 mg Tablet.jpg,3583d9bfda0c778350a2073e6aa3cb95249d4bbbb8dd1a71d27a44bf24826b24,105,0.12381080000341171
+PK-MED-125,Rosuvas-EZ 20 mg / 10 mg Tablet,datasets/medicine_images/PK-MED-125/box/Rosuvas-EZ 20 mg 10 mg Tablet.jpg,82f8a5447119096e0093bb38b56a2ed342f8eba4f7e0fe8c9ec9dd103455edb4,106,0.11125049999827752
+PK-MED-126,Inegy 10 mg / 20 mg Tablet,datasets/medicine_images/PK-MED-126/box/Inegy 10 mg 20 mg Tablet.jpg,08e3287f2e95d5500b11ebc365b8e524db982131edcb2a9e130b0ae7e0edd486,107,0.11796599999797763
+PK-MED-127,Inegy 10 mg / 40 mg Tablet,datasets/medicine_images/PK-MED-127/box/Inegy 10 mg 40 mg Tablet.jpg,19a59970d35db29f21de97cd8b2c686b6c2706fc89d95fa2b16db0a552f14881,108,0.11332979999860981
+PK-MED-128,Lipanthyl 145 mg Capsule,datasets/medicine_images/PK-MED-128/box/Lipanthyl 145 mg Capsule.jpg,22a9aa3e93b89a57ab7f1f67d85cf126652d93471e60382159c4b2845c2e0cf6,109,0.11002599999483209
+PK-MED-129,Lipanthyl 200 mg Capsule,datasets/medicine_images/PK-MED-129/box/Lipanthyl 200 mg Capsule.jpg,c3a0fb460691a73e8c8576d2c24c826aa6dbe6cfbf2a5bc9de3c7e5245825726,110,0.11157169999933103
+PK-MED-130,Lopid 600 mg Tablet,datasets/medicine_images/PK-MED-130/box/Lopid 600 mg Tablet.jpg,65de4c77e735efc5f760b5235fd26a7bfde8bc2d38a37f2d4a96c8bdeb2765f4,111,0.11055719999421854
+PK-MED-131,Livalo 2 mg Tablet,datasets/medicine_images/PK-MED-131/box/Livalo 2 mg Tablet.jpg,c8fa37407c5d5e5b67e451f06fc0c597f18078d86042d362a3b8c9aa23b336e2,112,0.11729910000576638
+PK-MED-132,Livalo 4 mg Tablet,datasets/medicine_images/PK-MED-132/box/Livalo 4 mg Tablet.jpg,a0b343f04127d3906135aaf39a72074328cf0a45d98fcc695d8b43f339edb846,113,0.11143079999601468
+PK-MED-133,Lipostat 20 mg Tablet,datasets/medicine_images/PK-MED-133/box/Lipostat 20 mg Tablet.jpg,a8a6354d20dee97accb68cc335ac3c6a788733e5798bcd3f6d5d2a037a6e738a,114,0.1256513000043924
+PK-MED-134,Lipostat 40 mg Tablet,datasets/medicine_images/PK-MED-134/box/Lipostat 40 mg Tablet.jpg,006fd221b5b7b939e32b5a2f47e330b9c37bed8cfa804d212ae60dfca4f6ff90,115,0.12230529999942519
+PK-MED-138,Naprosyn 250 mg Tablet,datasets/medicine_images/PK-MED-138/box/Naprosyn 250 mg Tablet.jpg,e7a31db38c21f0f79febee3212ff28175e64f10335db03cb52e1d7b92f534d5c,116,0.12425849999999627
+PK-MED-139,Naprosyn 500 mg Tablet,datasets/medicine_images/PK-MED-139/box/Naprosyn 500 mg Tablet.jpg,248ee782a3d0dda75a25f23e1f21d3d5a3549d6097065ac1a9cdeb11509602e9,117,0.10418030000437284
+PK-MED-140,Mobic 7.5 mg Tablet,datasets/medicine_images/PK-MED-140/box/Mobic 7.5 mg Tablet.jpg,743aeffefe95be58dab9c456763f6ea8dca1fef9c46ce2ebace951d092d5556c,118,0.12000389999593608
+PK-MED-141,Mobic 15 mg Tablet,datasets/medicine_images/PK-MED-141/box/Mobic 15 mg Tablet.jpg,98107a81401a2435e4a8d85a5e095751fe3067077cb88c278c241704d72df31b,119,0.14815240000461927
+PK-MED-142,Celebrex 100 mg Capsule,datasets/medicine_images/PK-MED-142/box/Celebrex 100 mg Capsule.jpg,29e9e0e33d129e2a0fc2e0b0ebee38e15a8f1396d0f0c62f3872ac546d8ddf62,120,0.12354649999906542
+PK-MED-143,Celebrex 200 mg Capsule,datasets/medicine_images/PK-MED-143/box/Celebrex 200 mg Capsule.jpg,348ceb6f626bd270f47af8925cf2e448490096db0250f7d7b0915a0573110461,121,0.19919429999572458
+PK-MED-144,Arcoxia 60 mg Tablet,datasets/medicine_images/PK-MED-144/box/Arcoxia 60 mg Tablet.jpg,647008527d7b60ef75782f5796d869c41a3bd97ad6c4dfbeb1459fe8588168c1,122,0.1452863999948022
+PK-MED-145,Arcoxia 90 mg Tablet,datasets/medicine_images/PK-MED-145/box/Arcoxia 90 mg Tablet.jpg,91c13b72f840d643e7974f265311df2efdb3183b73e3bbdf7d2f022388364017,123,0.12351789999956964
+PK-MED-146,Arcoxia 120 mg Tablet,datasets/medicine_images/PK-MED-146/box/Arcoxia 120 mg Tablet.jpg,c546290ab465db7700f5fa975a10c8666d308a096c8de0866c3d0c55c6564b99,124,0.11126800000056392
+PK-MED-147,Methotrexate 2.5 mg Tablet,datasets/medicine_images/PK-MED-147/box/Methotrexate 2.5 mg Tablet.jpg,e187785eb8237019617908e62b061fdbee1dd669820150a72bfaa045dd577700,125,0.11149390000355197
+PK-MED-148,Methotrexate 10 mg Tablet,datasets/medicine_images/PK-MED-148/box/Methotrexate 10 mg Tablet.jpg,ad3d26b5f1709ada8c3b7753d335170c5a94fab65558a97080d4661375622936,126,0.11387679999461398
+PK-MED-149,Arava 10 mg Tablet,datasets/medicine_images/PK-MED-149/box/Arava 10 mg Tablet.jpg,7ff00acccf21eea429b02f1e59aaafa3393e76daf8d0d5ae7199e001d8d09164,127,0.11675259999901755
+PK-MED-150,Arava 20 mg Tablet,datasets/medicine_images/PK-MED-150/box/Arava 20 mg Tablet.jpg,4a067e1c41a56a7a832fafdf96a1aa5af3258e0c9fde3c4e7fb1624fba38327d,128,0.11277519999566721
+PK-MED-151,Salazopyrin EN 500 mg Enteric-Coated Tablet,datasets/medicine_images/PK-MED-151/box/Salazopyrin EN 500 mg Enteric-Coated Tablet.jpg,177e7c88a7224f92ff48e3b89dca8a812c6d9a28bb2be7109e747c7dbbf71722,129,0.1063741999969352
+PK-MED-152,Plaquenil 200 mg Tablet,datasets/medicine_images/PK-MED-152/box/Plaquenil 200 mg Tablet.jpg,936a35a3d49e72de003c27cadea9caa97aa15b43e236917ca27dc778fba6dbf7,130,0.11483189999853494
+PK-MED-153,Zyloric 100 mg Tablet,datasets/medicine_images/PK-MED-153/box/Zyloric 100 mg Tablet.jpg,16d21263761966e34e7ab6f8a5d3c8fe90777a84ffdf10f5f3d201e317978eb8,131,0.10893510000460083
+PK-MED-154,Zyloric 300 mg Tablet,datasets/medicine_images/PK-MED-154/box/Zyloric 300 mg Tablet.jpg,d91b055bf0b26f174401c8c413a29d7622dc30dc0192d181de3cbdecbf51481f,132,0.11561229999642819
+PK-MED-155,Montiget 4 mg Chewable Tablet,datasets/medicine_images/PK-MED-155/box/Montiget 4 mg Tablet.jpg,cad000facf786ac794edb5cfbd85d50ce7356c52c9677e3818e855efa112249c,133,0.11678260000189766
+PK-MED-156,Montiget 5 mg Chewable Tablet,datasets/medicine_images/PK-MED-156/box/Montiget 5 mg Tablet.jpg,fb1fc7fb3d344b7080cf6160c5a6d6e651e73f3106a3ba5b1ac0883b07cf21aa,134,0.1071241999961785
+PK-MED-157,Montiget 10 mg Tablet,datasets/medicine_images/PK-MED-157/box/Montiget 10 mg Tablet.jpg,bb5630ad155705770c2606f629a13ff48fa6eaf386da1b392d08c08879598806,135,0.10159940000448842
+PK-MED-158,Ventolin 2 mg Tablet,datasets/medicine_images/PK-MED-158/box/Ventolin 2 mg Tablet.jpg,345d4b8ae95b2a786d686cb2808a64b048eeee3050d2ab15d5a4e495f99c303b,136,0.11689940000360366
+PK-MED-159,Ventolin 4 mg Tablet,datasets/medicine_images/PK-MED-159/box/Ventolin 4 mg Tablet.jpg,a78c517e89eabf027c1f2c34d5060848c7f8da29f491256d910176f71ab5d967,137,0.1131771000000299
+PK-MED-161,Seretide Diskus 50/100 mcg Inhaler,datasets/medicine_images/PK-MED-161/box/Seretide100.jpg,400e30fd68faed0586ee664e655ace04da19705081d8fc1da909ea5be26dbf3b,138,0.11318550000578398
+PK-MED-162,Seretide Diskus 50/250 mcg Inhaler,datasets/medicine_images/PK-MED-162/box/Seretide250.jpg,67a672708874a9f3290dd89051bf06ece888e47335c653941e79c9ccbd8db793,139,0.11646879999898374
+PK-MED-163,Seretide Diskus 50/500 mcg Inhaler,datasets/medicine_images/PK-MED-163/box/Seretide.jpg,9c7189f10a68eb330d3b0b2fe361ef9c7837b76fbc9bfafea8c81f9b638814bd,140,0.11093569999502506
+PK-MED-166,Spiriva HandiHaler 18 mcg Capsule,datasets/medicine_images/PK-MED-166/box/Spiriva HandiHaler 18 mcg Capsule.jpg,4c370fb8af81126f710c7bcf6a0eeb40f780764e7f95d100dfadc773b3216808,141,0.10913889999937965
+PK-MED-167,Theo-Dur 200 mg Extended-Release Tablet,datasets/medicine_images/PK-MED-167/box/Theo-Dur 200 mg Extended-Release Tablet.jpg,79d70344f057dca1ee48f9b63e178c7dba15b24e68e89b0b652beece1a97e55a,142,0.12093289999756962
+PK-MED-171,Zaditen 1 mg Tablet,datasets/medicine_images/PK-MED-171/box/Zaditen 1 mg Tablet.jpg,62744d6ba4405502f5e665e4340ea663cc2d3122ec81e714fc1cffebaa2ce1d2,143,0.12137719999736873
+PK-MED-172,Daxas 500 mcg Tablet,datasets/medicine_images/PK-MED-172/box/Daxas 500 mcg Tablet.jpg,507af36e70e7c296243dd79c2b2c7299b863cfa0ec84b59d17b99c68feadba07,144,0.12091169999621343
+PK-MED-174,Lasix 20 mg Tablet,datasets/medicine_images/PK-MED-174/box/Lasix 20 mg Tablet.jpg,36f28b616766c7aed93bddb90c9ded8b6b9346a036ace93c7fb17a6d7c297cef,145,0.1371205000032205
+PK-MED-175,Lasix 40 mg Tablet,datasets/medicine_images/PK-MED-175/box/Lasix 40 mg Tablet.jpg,8ae7afc89d0d753ab5deccb7731802c497ebf2785668c7f4edb9305bf451c682,146,0.1202906000035
+PK-MED-176,Renagel 800 mg Tablet,datasets/medicine_images/PK-MED-176/box/Renagel 800 mg Tablet.jpg,1e596a8b6eb225a5cbebf806d06b0871e1547421576451090cb32f7d502bbd51,147,0.1566744000010658
+PK-MED-177,Caltrate 600 mg Tablet,datasets/medicine_images/PK-MED-177/box/Caltrate 600 mg Tablet.jpg,f36bfbf9b3b96f4f3812b816d3216a4c1aca968210528359db6f6f625e360b89,148,0.15797529999690596
+PK-MED-178,Rocaltrol 0.25 mcg Softgel Capsule,datasets/medicine_images/PK-MED-178/box/Rocaltrol 0.25 mcg Softgel Capsule.jpg,063d46ba289df4b9ad49640db40f71c87819f663205b2f6898365e63267cbf1f,149,0.13523270000587218
+PK-MED-179,Rocaltrol 0.5 mcg Softgel Capsule,datasets/medicine_images/PK-MED-179/box/Rocaltrol 0.5 mcg Softgel Capsule.jpg,85a7465c1e9385904f4105e17fa6009760c369a1ab098b55a5cd8b1236ba56c2,150,0.12840320000395877
+PK-MED-181,Sodamint 600 mg Tablet,datasets/medicine_images/PK-MED-181/box/Sodamint 600 mg Tablet.jpg,6c41dad882be1b3b26932c1df6be4f491aceaa5f8bc521c27842a203d3104c7d,151,0.10720470000524074
+PK-MED-186,Febuget 40 mg Tablet,datasets/medicine_images/PK-MED-186/box/Febuget 40 mg Tablet.jpg,2317a89268604ab7ac48db07b1894b79a9e20695d69c86523495fe455bbaa99f,152,0.10658180000609718
+PK-MED-187,Febuget 80 mg Tablet,datasets/medicine_images/PK-MED-187/box/Febuget 80 mg Tablet.jpg,b0f46c1901107f27e07f62072874829ae0f9a6a74319f68bff79e7f28da5e3b7,153,0.12294760000077076
+PK-MED-188,Burinex 1 mg Tablet,datasets/medicine_images/PK-MED-188/box/Burinex 1 mg Tablet.jpg,e83c9ef2974d2df7265d0f88e6eb08744124abe0be02811490910b08c3e2316e,154,0.11666509999486152
+PK-MED-189,Burinex 5 mg Tablet,datasets/medicine_images/PK-MED-189/box/Burinex 5 mg Tablet.jpg,d9bc0104e02ac24c958d046659fb158d890c87d0f025d773fff68a1cbd2e805c,155,0.09799159999965923
+PK-MED-190,Risek 20 mg Capsule,datasets/medicine_images/PK-MED-190/box/Risek 20 mg Capsule.jpg,6688fc6e69ad103152b65633ba2e3cc4f4e66227eabfab6de20ddc94e85920a7,156,0.10448190000170143
+PK-MED-191,Risek 40 mg Capsule,datasets/medicine_images/PK-MED-191/box/Risek 40 mg Capsule.jpg,5107214afd1db8435818cd4193d08985a86cc6953d6736cb3f787a9482156da7,157,0.11511790000076871
+PK-MED-192,Nexum 20 mg Delayed-Release Capsule,datasets/medicine_images/PK-MED-192/box/Nexum 20 mg Capsule.jpg,64869da5ea3c35732180523d933c617042ae258e814b5d42cba9d64c450be815,158,0.10859630000049947
+PK-MED-193,Nexum 40 mg Delayed-Release Capsule,datasets/medicine_images/PK-MED-193/box/Nexum 40 mg Capsule.jpg,0a35abb2eb1b66d3e18a78a2024b3b8b43d47dda62725f200e85923319d58fa8,159,0.11504299999796785
+PK-MED-194,Zopent 20 mg Enteric-Coated Tablet,datasets/medicine_images/PK-MED-194/box/Zopent 20 mg Enteric-Coated Tablet.jpg,63074ab340b1743058644f4f3df3d3d278fe3cf8b336df9957558897f5319445,160,0.11189759999979287
+PK-MED-195,Zopent 40 mg Enteric-Coated Tablet,datasets/medicine_images/PK-MED-195/box/Zopent 40 mg Enteric-Coated Tablet.jpg,5bcaaedb5eec422e50d17541130ae86af504d83fa8efe10ef102514ca0516d21,161,0.11138449999998556
+PK-MED-196,Rabeloc 10 mg Enteric-Coated Tablet,datasets/medicine_images/PK-MED-196/box/Rabeloc 10 mg Enteric-Coated Tablet.jpg,fd2cb9ae8a0a900ef96a346e91e7519704b6c8cad919f976e1f1329f194194c0,162,0.11639730000024429
+PK-MED-197,Rabeloc 20 mg Enteric-Coated Tablet,datasets/medicine_images/PK-MED-197/box/Rabeloc 20 mg Enteric-Coated Tablet.jpg,b538b42746c86f58e7383357123d8a05d5b5bf082cbb64bace724c6da5a38548,163,0.10139109999727225
+PK-MED-200,Famot 20 mg Tablet,datasets/medicine_images/PK-MED-200/box/Famot 20 mg Tablet.jpg,e15aca62a3fecdf0fa4d11f43fa32cddd2ac84c4a406972cf7fdfee719b70489,164,0.11685120000038296
+PK-MED-201,Famot 40 mg Tablet,datasets/medicine_images/PK-MED-201/box/Famot 40 mg Tablet.jpg,48de2a503d2a76fc97462497119f9c4771db588f31c3f8d669cce97ec312abe7,165,0.10909640000318177
+PK-MED-204,Motilium 10 mg Tablet,datasets/medicine_images/PK-MED-204/box/Motilium 10 mg Tablet.jpg,0403027fa7ca7d26cb8c87947e3cd12f6c75f531714453bd7daf17642931dc05,166,0.18765600000187987
+PK-MED-205,Ganaton 50 mg Tablet,datasets/medicine_images/PK-MED-205/box/Ganaton 50 mg Tablet.jpg,4c38c7aee1ca1a2833c5b3d4743fb8142e5e58ad56eb23689d9a885b93d3a98e,167,0.09856090000539552
