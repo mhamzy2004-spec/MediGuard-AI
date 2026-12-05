@@ -11,10 +11,9 @@ enum UserRole {
   final String label;
 
   static UserRole fromJson(String value) =>
-      values.firstWhere((r) => r.name == value, orElse: () => UserRole.patient);
+      values.firstWhere((r) => r.name == value);
 }
 
-/// Signed-in account, from `GET /auth/me`.
 @immutable
 class User {
   const User({

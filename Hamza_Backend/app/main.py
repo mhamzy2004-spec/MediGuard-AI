@@ -11,6 +11,8 @@ from app.api.verification import router as verification_router
 from app.api.schedules import router as schedule_router
 from app.api.reminders import router as reminder_router
 from app.api.auth import router as auth_router
+from app.api.profile import router as profile_router
+from app.api.caregiver_links import router as caregiver_links_router
 
 app = FastAPI(
     title="MediGuard AI",
@@ -36,6 +38,8 @@ app.include_router(verification_router)
 app.include_router(schedule_router)
 app.include_router(reminder_router)
 app.include_router(auth_router)
+app.include_router(profile_router)
+app.include_router(caregiver_links_router)
 
 @app.get("/")
 def home():

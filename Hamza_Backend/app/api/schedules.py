@@ -1,9 +1,21 @@
-
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 from sqlalchemy.exc import SQLAlchemyError
 
 from app.db.database import get_db
+
+from app.models.user import User, UserRole
+
+from app.core.dependencies import (
+    get_current_user,
+    require_roles
+)
+
+from app.core.permissions import (
+    check_patient_access,
+    check_prescription_item_access,
+    check_schedule_access
+)
 
 from app.schemas.medication_schedule import (
     MedicationScheduleCreate,
@@ -32,8 +44,17 @@ router = APIRouter(
 )
 def store_schedule(
     data: MedicationScheduleCreate,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(
+        require_roles(UserRole.PATIENT)
+    )
 ):
+
+    check_prescription_item_access(
+        db,
+        current_user,
+        data.prescription_item_id
+    )
 
     try:
         return create_schedule(db, data)
@@ -70,8 +91,15 @@ def store_schedule(
 )
 def schedule_details(
     schedule_id: int,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
 ):
+
+    check_schedule_access(
+        db,
+        current_user,
+        schedule_id
+    )
 
     schedule = get_schedule(db, schedule_id)
 
@@ -91,8 +119,15 @@ def schedule_details(
 )
 def item_schedules(
     prescription_item_id: int,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
 ):
+
+    check_prescription_item_access(
+        db,
+        current_user,
+        prescription_item_id
+    )
 
     try:
         return get_item_schedules(
@@ -114,8 +149,15 @@ def item_schedules(
 )
 def patient_schedules(
     patient_id: int,
-    db: Session = Depends(get_db)
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user)
 ):
+
+    check_patient_access(
+        db,
+        current_user,
+        patient_id
+    )
 
     try:
         return get_patient_schedules(

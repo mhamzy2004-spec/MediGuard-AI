@@ -5,13 +5,16 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../../core/config/demo_mode.dart';
 import '../../../../core/network/api_client.dart';
 import '../../../../core/storage/token_storage.dart';
+
 import '../../data/api_auth_repository.dart';
 import '../../data/auth_repository.dart';
 import '../../data/demo_auth_repository.dart';
 import '../../data/user.dart';
 
 final authRepositoryProvider = Provider<AuthRepository>((ref) {
-  if (ref.watch(demoModeProvider)) return DemoAuthRepository();
+  if (ref.watch(demoModeProvider)) {
+    return DemoAuthRepository();
+  }
 
   return ApiAuthRepository(
     ref.watch(apiClientProvider),
@@ -19,12 +22,6 @@ final authRepositoryProvider = Provider<AuthRepository>((ref) {
   );
 });
 
-/// The signed-in user, or null (D-007).
-/// The router redirects when the authentication state changes.
-///
-/// Registration creates an account without automatically signing in.
-/// Login authenticates the user and updates the session state.
-/// Errors are passed to the calling screen.
 class SessionNotifier extends AsyncNotifier<User?> {
   AuthRepository get _repo => ref.read(authRepositoryProvider);
 
@@ -48,7 +45,7 @@ class SessionNotifier extends AsyncNotifier<User?> {
     state = AsyncData(user);
   }
 
-  // Register a new account without automatic login.
+  // Register without automatically logging in.
   Future<void> register({
     required String fullName,
     required String email,
@@ -61,9 +58,29 @@ class SessionNotifier extends AsyncNotifier<User?> {
       password: password,
       role: role,
     );
+  }
 
-    // The signup screen redirects the user to login.
-    // No automatic login or JWT generation here.
+  // Synchronize updated profile information
+  // without reloading the authentication session.
+  void updateUserProfile({required int userId, required String fullName}) {
+    final currentUser = state.value;
+
+    if (currentUser == null || currentUser.id != userId) {
+      return;
+    }
+
+    if (currentUser.fullName == fullName) {
+      return;
+    }
+
+    state = AsyncData(
+      User(
+        id: currentUser.id,
+        fullName: fullName,
+        email: currentUser.email,
+        role: currentUser.role,
+      ),
+    );
   }
 
   // Clear the authentication token and session.

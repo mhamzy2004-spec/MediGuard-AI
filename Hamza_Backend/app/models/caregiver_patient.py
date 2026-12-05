@@ -6,7 +6,8 @@ from sqlalchemy import (
     Boolean,
     ForeignKey,
     DateTime,
-    UniqueConstraint
+    UniqueConstraint,
+    CheckConstraint
 )
 from sqlalchemy.sql import func
 from app.db.database import Base
@@ -21,6 +22,15 @@ class CaregiverPatient(Base):
             "caregiver_id",
             "patient_id",
             name="uq_caregiver_patient"
+        ),
+        CheckConstraint(
+            "status IN ('pending', 'approved', 'rejected', 'revoked')",
+            name="ck_caregiver_patient_status"
+        ),
+        CheckConstraint(
+            "(status = 'approved' AND is_approved = TRUE) OR "
+            "(status != 'approved' AND is_approved = FALSE)",
+            name="ck_caregiver_patient_approval"
         ),
     )
 
@@ -46,6 +56,14 @@ class CaregiverPatient(Base):
     is_approved = Column(
         Boolean,
         default=False,
+        server_default="false",
+        nullable=False
+    )
+
+    status = Column(
+        String(20),
+        default="pending",
+        server_default="pending",
         nullable=False
     )
 
@@ -53,4 +71,16 @@ class CaregiverPatient(Base):
         DateTime(timezone=True),
         server_default=func.now(),
         nullable=False
+    )
+
+    updated_at = Column(
+        DateTime(timezone=True),
+        server_default=func.now(),
+        onupdate=func.now(),
+        nullable=False
+    )
+
+    responded_at = Column(
+        DateTime(timezone=True),
+        nullable=True
     )

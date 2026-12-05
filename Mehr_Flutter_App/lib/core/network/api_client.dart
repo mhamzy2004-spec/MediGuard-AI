@@ -7,9 +7,6 @@ import '../config/env.dart';
 import '../storage/token_storage.dart';
 import 'api_exception.dart';
 
-/// Single HTTP client for the FastAPI backend (D-006). Attaches the bearer
-/// token, clears it on 401 (no refresh token exists, G-07), and turns every
-/// failure into an [ApiException].
 class ApiClient {
   ApiClient({required String baseUrl, required TokenStorage tokens, Dio? dio})
     : _dio =
@@ -26,7 +23,11 @@ class ApiClient {
       InterceptorsWrapper(
         onRequest: (options, handler) async {
           final token = await tokens.read();
-          if (token != null) options.headers['Authorization'] = 'Bearer $token';
+
+          if (token != null) {
+            options.headers['Authorization'] = 'Bearer $token';
+          }
+
           handler.next(options);
         },
         onError: (error, handler) async {
@@ -34,6 +35,7 @@ class ApiClient {
             await tokens.clear();
             _unauthorized.add(null);
           }
+
           handler.next(error);
         },
       ),
@@ -41,16 +43,26 @@ class ApiClient {
   }
 
   final Dio _dio;
+
   final _unauthorized = StreamController<void>.broadcast();
 
-  /// Fires when the server rejects the token, so the session can end.
   Stream<void> get unauthorized => _unauthorized.stream;
 
+  // GET request
   Future<dynamic> get(String path, {Map<String, dynamic>? query}) =>
       _send(() => _dio.get<dynamic>(path, queryParameters: query));
 
+  // POST request
   Future<dynamic> post(String path, {Object? data}) =>
       _send(() => _dio.post<dynamic>(path, data: data));
+
+  // PATCH request
+  Future<dynamic> patch(String path, {Object? data}) =>
+      _send(() => _dio.patch<dynamic>(path, data: data));
+
+  // DELETE request
+  Future<dynamic> delete(String path, {Object? data}) =>
+      _send(() => _dio.delete<dynamic>(path, data: data));
 
   Future<dynamic> _send(Future<Response<dynamic>> Function() request) async {
     try {
