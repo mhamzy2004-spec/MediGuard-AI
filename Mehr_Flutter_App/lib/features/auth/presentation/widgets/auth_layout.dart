@@ -1,3 +1,4 @@
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../app/theme/app_breakpoints.dart';
@@ -6,8 +7,8 @@ import '../../../../core/assets/app_assets.dart';
 import '../../../../core/widgets/media/app_image.dart';
 import 'brand_panel.dart';
 
-/// Frame for the sign-in screens (ui_plan.md §4): a single centred column
-/// up to 440 wide, plus a brand panel on the left on desktop widths.
+/// Responsive authentication layout for MediGuard AI.
+/// Supports mobile, tablet and desktop screens.
 class AuthLayout extends StatelessWidget {
   const AuthLayout({
     super.key,
@@ -29,7 +30,9 @@ class AuthLayout extends StatelessWidget {
       padding: EdgeInsets.all(size.pagePadding),
       child: Center(
         child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: AppSizes.maxAuthWidth),
+          constraints: const BoxConstraints(
+            maxWidth: AppSizes.maxAuthWidth,
+          ),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
@@ -39,12 +42,17 @@ class AuthLayout extends StatelessWidget {
               ],
               Semantics(
                 header: true,
-                child: Text(title, style: text.headlineMedium),
+                child: Text(
+                  title,
+                  style: text.headlineMedium,
+                ),
               ),
               const SizedBox(height: AppSpacing.xs),
               Text(
                 subtitle,
-                style: text.bodyLarge?.copyWith(color: text.bodyMedium?.color),
+                style: text.bodyLarge?.copyWith(
+                  color: text.bodyMedium?.color,
+                ),
               ),
               const SizedBox(height: AppSpacing.xl),
               ...children,
@@ -59,8 +67,14 @@ class AuthLayout extends StatelessWidget {
         child: size == WindowSize.expanded
             ? Row(
                 children: [
-                  const Expanded(flex: 5, child: BrandPanel()),
-                  Expanded(flex: 6, child: Center(child: form)),
+                  const Expanded(
+                    flex: 5,
+                    child: BrandPanel(),
+                  ),
+                  Expanded(
+                    flex: 6,
+                    child: Center(child: form),
+                  ),
                 ],
               )
             : Center(child: form),
@@ -69,27 +83,20 @@ class AuthLayout extends StatelessWidget {
   }
 }
 
+/// MediGuard AI branding for mobile and tablet screens.
 class _AppMark extends StatelessWidget {
   const _AppMark();
 
   @override
   Widget build(BuildContext context) {
-    return Row(
-      children: [
-        const AppImage(
-          AppAssets.logoMark,
-          width: 44,
-          height: 44,
-          borderRadius: 12,
-        ),
-        const SizedBox(width: AppSpacing.sm),
-        Flexible(
-          child: Text(
-            'MediGuard AI',
-            style: Theme.of(context).textTheme.titleLarge,
-          ),
-        ),
-      ],
+    return const Center(
+      child: AppImage(
+        AppAssets.logoMark,
+        width: 200,
+        height: 200,
+        fit: BoxFit.contain,
+        borderRadius: 20,
+      ),
     );
   }
 }

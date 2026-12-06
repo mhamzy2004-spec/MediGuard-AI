@@ -1,4 +1,13 @@
 
+from fastapi import UploadFile, File
+
+from app.core.config import MAX_MEDICINE_IMAGE_SIZE
+
+from app.schemas.recognition import RecognitionResponse
+
+from app.services.recognition_service import (
+    recognize_medicine
+)
 import httpx
 
 from fastapi import (
@@ -143,3 +152,52 @@ def saved_medicines(
 ):
 
     return get_all_medicines(db)
+
+@router.post(
+    "/recognize",
+    response_model=RecognitionResponse
+)
+async def medicine_recognition(
+    file: UploadFile = File(...),
+    current_user: User = Depends(
+        require_roles(UserRole.PATIENT)
+    )
+):
+
+    try:
+
+        if file.content_type not in {
+            "image/jpeg",
+            "image/png"
+        }:
+
+            raise HTTPException(
+                status_code=415,
+                detail="Only JPEG and PNG images are supported"
+            )
+
+        image_bytes = await file.read(
+            MAX_MEDICINE_IMAGE_SIZE + 1
+        )
+
+        if not image_bytes:
+
+            raise HTTPException(
+                status_code=400,
+                detail="Empty image"
+            )
+
+        if len(image_bytes) > MAX_MEDICINE_IMAGE_SIZE:
+
+            raise HTTPException(
+                status_code=413,
+                detail="Image exceeds 10 MB limit"
+            )
+
+        return await recognize_medicine(
+            image_bytes,
+            file.content_type
+        )
+
+    finally:
+        await file.close()

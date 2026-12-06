@@ -1,0 +1,1 @@
+"""MediGuard prescription OCR and NER prototype."""

@@ -24,3 +24,24 @@ __pycache__/
 
 # Generated preprocessed images
 Laiba_AI_Models/datasets/processed_images/
+# AI virtual environment
+.venv_ai/
+
+# Temporary AI testing files
+/test_ai_local.py
+
+# Temporary uploaded images
+temp_uploads/
+
+# Downloaded AI model weights
+*.safetensors
+*.onnx
+# Local diagnostic and duplicate asset files
+/debug_recognition.py
+/sample_prescription.png
+/MediGuard.png
+
+# Local diagnostic and duplicate asset files
+/debug_recognition.py
+/sample_prescription.png
+/MediGuard.png

@@ -22,6 +22,10 @@ class PrescriptionItemCreate(BaseModel):
         max_length=255,
     )
 
+    strength: str | None = Field(
+        default=None, max_length=100
+    )
+
     dosage: str | None = Field(
         default=None, max_length=100
     )

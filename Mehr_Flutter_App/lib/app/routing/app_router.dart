@@ -15,8 +15,13 @@ import '../../features/caregiver/presentation/screens/linked_patients_screen.dar
 
 import '../../features/dashboard/presentation/screens/dashboard_screen.dart';
 import '../../features/notifications/presentation/screens/notifications_screen.dart';
+
 import '../../features/prescription/presentation/screens/review_prescription_screen.dart';
+import '../../features/prescription/presentation/screens/scan_selection_screen.dart';
 import '../../features/prescription/presentation/screens/scan_prescription_screen.dart';
+
+import '../../features/recognition/presentation/screens/medicine_scan_screen.dart';
+
 import '../../features/profile/presentation/screens/profile_screen.dart';
 import '../../features/reminders/presentation/screens/dose_reminder_screen.dart';
 import '../../features/reminders/presentation/screens/dose_result_screen.dart';
@@ -61,7 +66,15 @@ final appRouterProvider = Provider<GoRouter>((ref) {
 
         _tab(Routes.schedule, (_) => const MedicationCalendarScreen()),
 
-        _tab(Routes.scan, (_) => const ScanPrescriptionScreen(), [
+        // AI scanner selection and live recognition.
+        _tab(Routes.scan, (_) => const ScanSelectionScreen(), [
+          // Medicine packaging recognition.
+          _page('medicine', (_) => const MedicineScanScreen()),
+
+          // Prescription capture and OCR extraction.
+          _page('prescription', (_) => const ScanPrescriptionScreen()),
+
+          // Review and save extracted prescription.
           _page('review', (_) => const ReviewPrescriptionScreen()),
         ]),
 
@@ -75,7 +88,6 @@ final appRouterProvider = Provider<GoRouter>((ref) {
           _page(Routes.caregiverHome, (_) => const CaregiverDashboardScreen()),
         ),
 
-        // Caregiver Patients.
         // Caregiver Patients.
         _branch(
           _page(Routes.caregiverPatients, (_) => const LinkedPatientsScreen()),

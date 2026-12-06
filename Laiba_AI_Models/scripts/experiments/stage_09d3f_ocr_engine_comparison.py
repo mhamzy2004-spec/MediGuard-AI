@@ -1,6 +1,7 @@
 
 import argparse
 import hashlib
+import importlib
 import json
 import sys
 import subprocess
@@ -398,7 +399,7 @@ def initialize_engine(engine):
 
     elif engine == "easyocr":
 
-        import easyocr
+        easyocr = importlib.import_module("easyocr")
 
         instance = easyocr.Reader(
             ["en"],
@@ -408,7 +409,7 @@ def initialize_engine(engine):
 
     elif engine == "tesseract":
 
-        import pytesseract
+        pytesseract = importlib.import_module("pytesseract")
 
         if TESSERACT_PATH.exists():
             pytesseract.pytesseract.tesseract_cmd = (
@@ -479,9 +480,12 @@ def run_ocr(engine, image_path):
         results = instance.readtext(
             str(image_path),
             detail=1,
-            paragraph=False
+            paragraph=False,
+            canvas_size=1280,
+            mag_ratio=1.0,
+            batch_size=1,
+            workers=0
         )
-
         for _, text, confidence in results:
 
             text = str(text).strip()

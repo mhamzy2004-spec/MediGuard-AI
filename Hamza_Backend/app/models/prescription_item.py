@@ -1,4 +1,3 @@
-
 from sqlalchemy import (
     Column,
     Integer,
@@ -39,6 +38,8 @@ class PrescriptionItem(Base):
         String(255),
         nullable=False
     )
+
+    strength = Column(String(100), nullable=True)
 
     dosage = Column(String(100), nullable=True)
 

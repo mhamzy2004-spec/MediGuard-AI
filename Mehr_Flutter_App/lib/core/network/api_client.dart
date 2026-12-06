@@ -64,6 +64,37 @@ class ApiClient {
   Future<dynamic> delete(String path, {Object? data}) =>
       _send(() => _dio.delete<dynamic>(path, data: data));
 
+  // Multipart image upload for AI medicine recognition
+  Future<dynamic> uploadImage(
+    String path, {
+    required List<int> bytes,
+    required String filename,
+    required String contentType,
+    CancelToken? cancelToken,
+  }) {
+    final formData = FormData.fromMap({
+      'file': MultipartFile.fromBytes(
+        bytes,
+        filename: filename,
+        contentType: DioMediaType.parse(contentType),
+      ),
+    });
+
+    return _send(
+      () => _dio.post<dynamic>(
+        path,
+        data: formData,
+        cancelToken: cancelToken,
+        options: Options(
+          contentType: Headers.multipartFormDataContentType,
+          receiveTimeout: const Duration(minutes: 21),
+          sendTimeout: const Duration(seconds: 60),
+        ),
+      ),
+    );
+  }
+
+  // Common API response and error handling
   Future<dynamic> _send(Future<Response<dynamic>> Function() request) async {
     try {
       return (await request()).data;

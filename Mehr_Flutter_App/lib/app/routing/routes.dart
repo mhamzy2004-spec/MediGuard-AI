@@ -9,6 +9,8 @@ abstract final class Routes {
   static const home = '/home';
   static const schedule = '/schedule';
   static const scan = '/scan';
+  static const scanMedicine = '/scan/medicine';
+  static const scanPrescription = '/scan/prescription';
   static const scanReview = '/scan/review';
   static const profile = '/profile';
 

@@ -1,3 +1,4 @@
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../app/theme/app_icons.dart';
@@ -5,21 +6,23 @@ import '../../../../app/theme/app_spacing.dart';
 import '../../../../core/assets/app_assets.dart';
 import '../../../../core/widgets/media/app_image.dart';
 
-/// Desktop-only left panel on the sign-in screens: what the app does, in
-/// three plain sentences.
+/// Desktop branding panel for MediGuard AI authentication screens.
 class BrandPanel extends StatelessWidget {
   const BrandPanel({super.key});
 
   static const _points = [
     (
       AppIcons.scan,
-      'Scan a prescription and check every detail before it is saved.',
+      'Scan prescriptions and review extracted medication details.',
     ),
     (
       AppIcons.due,
-      'Get reminded when a dose is due, and record what you took.',
+      'Manage your medication schedules and reminders.',
     ),
-    (AppIcons.caregiver, 'Let a family member keep an eye on your medicines.'),
+    (
+      AppIcons.caregiver,
+      'Stay connected with your caregiver.',
+    ),
   ];
 
   @override
@@ -35,37 +38,43 @@ class BrandPanel extends StatelessWidget {
         color: scheme.primaryContainer,
         borderRadius: BorderRadius.circular(AppRadius.sheet),
       ),
-      alignment: Alignment.centerLeft,
+      alignment: Alignment.center,
       child: SingleChildScrollView(
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Row(
-              children: [
-                const AppImage(
-                  AppAssets.logoMark,
-                  width: 48,
-                  height: 48,
-                  borderRadius: 12,
-                ),
-                const SizedBox(width: AppSpacing.sm),
-                Flexible(
-                  child: Text(
-                    'MediGuard AI',
-                    style: text.titleLarge?.copyWith(color: ink),
-                  ),
-                ),
-              ],
+            // MediGuard AI logo
+            const Center(
+              child: AppImage(
+                AppAssets.logoMark,
+                width: 280,
+                height: 280,
+                fit: BoxFit.contain,
+                borderRadius: 24,
+              ),
             ),
-            const SizedBox(height: AppSpacing.xxxl),
-            Text(
-              'Your prescriptions, doses and reminders in one place.',
-              style: text.displaySmall?.copyWith(color: ink),
-            ),
+
             const SizedBox(height: AppSpacing.xxl),
+
+            // Brand headline
+            Center(
+              child: Text(
+                'Intelligent medication management, made simpler.',
+                style: text.displaySmall?.copyWith(
+                  color: ink,
+                ),
+                textAlign: TextAlign.center,
+              ),
+            ),
+
+            const SizedBox(height: AppSpacing.xxl),
+
+            // Application features
             for (final (icon, line) in _points)
               Padding(
-                padding: const EdgeInsets.only(bottom: AppSpacing.lg),
+                padding: const EdgeInsets.only(
+                  bottom: AppSpacing.lg,
+                ),
                 child: Row(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -74,7 +83,9 @@ class BrandPanel extends StatelessWidget {
                     Expanded(
                       child: Text(
                         line,
-                        style: text.bodyLarge?.copyWith(color: ink),
+                        style: text.bodyLarge?.copyWith(
+                          color: ink,
+                        ),
                       ),
                     ),
                   ],
